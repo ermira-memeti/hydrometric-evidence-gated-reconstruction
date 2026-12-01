@@ -1,0 +1,90 @@
+{
+  "NOAA_stations": [
+    "8518750",
+    "8724580",
+    "9414290"
+  ],
+  "USGS_stations": [
+    "USGS-01491000",
+    "USGS-01646500"
+  ],
+  "block_bootstrap_block_days": 5,
+  "block_bootstrap_replicates": 2000,
+  "block_bootstrap_seed": 20261109,
+  "calibration_on_test_forbidden": true,
+  "created_before_acquisition_utc_date": "2026-11-09",
+  "daily_candidate_windows_per_series": 4,
+  "external_preregistration": false,
+  "frozen_input_sha256": {
+    "phase18_calibration_quantiles.csv": "d8988412a2a481cecc621c51f738988e33d664e6f1ec126db1ea9bdd1ad1a8b0",
+    "phase18_frozen_reconstruction_source.py": "270c062f4db4be5e35abc86b4ce0faca2d03407f474f925bb7f461397d673f43",
+    "phase18_model_selection.csv": "c6a9e823de0fcfbbba36b2b0dcba7da5e13fa226b59014b6fb865d922a242183",
+    "phase18_protocol.json": "c064348ba4217bbb4ce1ee001606db083cde4d185b25436dc6d1efd70ac2d493",
+    "phase18_series_profiles.csv": "796ebab14696d44f579104a66f86f351f89b62d1f7ff146f6be99871ca256252",
+    "phase19_frozen_evaluation_source.py": "76ae4810e5546f0461ed359c3594cfd16295fae04e94b4e383231cf2dd92b58f",
+    "phase19_interval_quantiles.csv": "b46617efd8e5f9d688dabc9d8a324c1de8db744a22881f61d79cc0084485d99e",
+    "phase19_risk_screen_tuning.csv": "77f2ca954b63f3fc2d980dc65cd8b471585349652ee5472fd00aa4334223c9f0"
+  },
+  "gap_minutes": [
+    30,
+    60,
+    180,
+    360
+  ],
+  "gap_start_utc_by_duration": {
+    "180": "12:00:00",
+    "30": "02:00:00",
+    "360": "17:00:00",
+    "60": "07:00:00"
+  },
+  "illustrative_error_tolerances": {
+    "primary": {
+      "NOAA": {
+        "unit": "m",
+        "value": 0.05
+      },
+      "USGS": {
+        "unit": "ft",
+        "value": 0.1
+      }
+    },
+    "secondary": {
+      "NOAA": {
+        "unit": "m",
+        "value": 0.1
+      },
+      "USGS": {
+        "unit": "ft",
+        "value": 0.2
+      }
+    }
+  },
+  "nominal_whole_gap_interval_coverage": 0.9,
+  "old_legacy_risk_threshold_fraction_frozen_training_iqr": 0.15,
+  "phase": "20",
+  "phase19_frozen_pooled_risk_threshold_normalized_conservative_halfwidth": 0.3,
+  "planned_candidate_windows": 600,
+  "protocol_sha256": "b78d52a2b39de2ca464bfaf487b182c7597551784262cba695d11e3e0629b6af",
+  "protocol_version": "P4-20-1.0",
+  "provider_units_references": {
+    "NOAA": {
+      "cadence_minutes": 6,
+      "datum": "station_specific_MSL",
+      "unit": "m"
+    },
+    "USGS": {
+      "cadence_minutes": 15,
+      "datum": "station_specific_local_gage_zero",
+      "unit": "ft"
+    }
+  },
+  "remarks": [
+    "The new fixed-unit limits are illustrative engineering stress tests, not certified measurement tolerances.",
+    "May 2025 is completely held out for source-linked retrospective masked-gap testing.",
+    "No new Environment Agency historical data requested."
+  ],
+  "role": "sealed_holdout_2025_may",
+  "source_interval_utc_end": "2025-05-30",
+  "source_interval_utc_start": "2025-05-01",
+  "target_context_each_side": 4
+}

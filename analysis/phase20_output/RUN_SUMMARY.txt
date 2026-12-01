@@ -1,0 +1,7 @@
+Paper 4 - Phase 20 | MAY 2025 independent-season RAW acquisition
+Status: COMPLETE
+Archived JSON files: 26
+Observation items (before deduplication/eligibility checks): 27242
+Failed source requests: 0
+Source warnings: 0
+No model was evaluated here. Upload the ZIP to permit an independent audit.

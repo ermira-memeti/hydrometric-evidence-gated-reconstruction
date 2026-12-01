@@ -1,0 +1,5 @@
+metric,observed_pooled_windows,bootstrap_2_5,bootstrap_97_5,replicates,seed,resampling_unit,station_weights
+adaptive_minus_pchip,-0.024032146747245367,-0.037282851461926975,-0.013144915797110593,2000,20261109,5-day shared UTC calendar blocks,eligible-window weighted
+adaptive_minus_localtrend,0.0052498815917383715,2.798796592065611e-05,0.010578383141118041,2000,20261109,5-day shared UTC calendar blocks,eligible-window weighted
+adaptive_coverage,0.9392361111111112,0.9322344322344323,0.9480107724767132,2000,20261109,5-day shared UTC calendar blocks,eligible-window weighted
+adaptive_acceptance,0.4479166666666667,0.4166437728937729,0.4797297297297297,2000,20261109,5-day shared UTC calendar blocks,eligible-window weighted

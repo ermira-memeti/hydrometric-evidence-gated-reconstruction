@@ -1,0 +1,22 @@
+{
+  "project": "Paper 4 Phase 18 - retrospective gap reconstruction, interval calibration and abstention pilot",
+  "design": "reproducible offline retrospective evaluation; 9 independent measurement series",
+  "seed": 20261105,
+  "train_fraction": 0.50,
+  "calibration_fraction": 0.25,
+  "test_fraction": 0.25,
+  "gap_minutes": [30, 60, 180, 360],
+  "max_nonoverlapping_windows_per_series_split_duration": 12,
+  "minimum_context_samples_each_side": 4,
+  "methods": ["persistence", "linear", "pchip", "harmonic"],
+  "adaptive_candidates": ["linear", "pchip", "harmonic"],
+  "selection_rule": "lowest training-window mean absolute error normalized by fixed training IQR; tie order linear, pchip, harmonic",
+  "interval_alpha": 0.10,
+  "interval_scope": "per whole gap: half-width from conservative quantile of maximum absolute gap error normalized by a visible-boundary scale, pooled by gap duration",
+  "risk_threshold_fraction_of_training_iqr": 0.15,
+  "risk_sensitivity_fractions_of_training_iqr": [0.10, 0.15, 0.20],
+  "retrospective": true,
+  "time_series_validity": "do not interpolate across natural missing slots, series identities, quantities, or datums",
+  "interval_caution": "empirical historical calibration only; time dependence means no unconditional coverage guarantee",
+  "significance_caution": "no independence claim for overlapping duration-specific experiments, and no sensor metrological-uncertainty inference"
+}

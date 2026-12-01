@@ -1,0 +1,8 @@
+{
+  "seed": 20261109,
+  "replicates": 2000,
+  "n_cases": 576,
+  "primary": "5-day blocks resampled independently within 5 stations, equal station weighting",
+  "secondary": "6 shared UTC five-day blocks, pooled eligible-window weighting",
+  "interpretation": "descriptive, post-hoc computational uncertainty; not population generalization"
+}

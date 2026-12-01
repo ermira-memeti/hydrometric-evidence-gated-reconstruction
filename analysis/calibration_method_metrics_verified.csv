@@ -1,0 +1,4 @@
+method,n,nmae,coverage,accepted,accept_over_tol,mean_normalized_fullwidth
+adaptive,576,0.06234680303,541,258,10,1.996574827
+pchip,576,0.08637894978,541,250,4,3.123113078
+localtrend,576,0.05709692144,538,265,4,1.675604375
