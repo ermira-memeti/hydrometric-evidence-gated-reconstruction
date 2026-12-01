@@ -1,0 +1,101 @@
+{
+  "protocol_id": "P4-PH22-2026-12-01-V1",
+  "version": "1.0.0",
+  "date_frozen": "2026-12-01",
+  "label_status": "DESIGNER_POLICY_EXPECTATIONS_ONLY_NOT_INDEPENDENT_TRUTH",
+  "unit_of_analysis": "claim/task nested in evidence event and station",
+  "decision_values": [
+    "ACCEPT_LOCAL_STAGE",
+    "ACCEPT_ABSOLUTE_ELEVATION",
+    "QUALIFY",
+    "DEFER"
+  ],
+  "evaluation_only_values": [
+    "NOT_ASSESSED"
+  ],
+  "claim_scope": [
+    "ORIGINAL_STAGE",
+    "RECONSTRUCTED_STAGE",
+    "ABSOLUTE_ELEVATION",
+    "DATUM_ASSERTION",
+    "QUALITY_EVENT",
+    "ERROR_EVALUATION"
+  ],
+  "reason_codes": [
+    "SOURCE_HASH_MISSING",
+    "SOURCE_HASH_MISMATCH",
+    "SERIES_MISMATCH",
+    "UNIT_MISMATCH",
+    "DATUM_INCOMPATIBLE",
+    "DATUM_LINEAGE_UNRESOLVED",
+    "STALE_REFERENCE_VERSION",
+    "EVIDENCE_FUTURE",
+    "EVIDENCE_TIME_UNKNOWN",
+    "INSTRUMENT_FAULT",
+    "CORRECTION_NOT_TRACEABLE",
+    "NO_INDEPENDENT_TRUTH",
+    "TIME_ALIGNMENT_UNVERIFIED",
+    "TIMEZONE_UNKNOWN",
+    "HISTORICAL_VALIDITY_UNVERIFIED",
+    "SOURCE_QUALITY_EXCLUSION_DOCUMENTED",
+    "DOCUMENTED_CORRECTION",
+    "COMPATIBLE_REFERENCE_ASOF",
+    "ADMISSIBLE_RECORDED_STAGE"
+  ],
+  "rules": [
+    {
+      "id": "R01",
+      "logic": "Original source must be linked to station/measurement series, source record ID, unit, reference, and original SHA-256; mismatch or absent required evidence -> DEFER."
+    },
+    {
+      "id": "R02",
+      "logic": "Reconstruction is never relabeled as a direct instrument observation; absent target truth -> NOT_ASSESSED for numeric error, and DEFER if asked to certify an actual reading."
+    },
+    {
+      "id": "R03",
+      "logic": "For instrument-fault evidence affecting target interval, uncorrected stage cannot be unconditionally accepted; documented corrected outputs may be QUALIFY with explicit correction lineage and no independence claim."
+    },
+    {
+      "id": "R04",
+      "logic": "For an original local-stage observation with archived admissible quality and traceable source, ACCEPT_LOCAL_STAGE only within the recorded local reference; instrument accuracy is not independently certified."
+    },
+    {
+      "id": "R05",
+      "logic": "ACCEPT_ABSOLUTE_ELEVATION only when original/estimated stage, target reference frame, valid-from/to, relevant benchmark/transform, authorized method/version, and evidence availability as-of evaluation are supported; otherwise DEFER or QUALIFY only narrower true assertions."
+    },
+    {
+      "id": "R06",
+      "logic": "Reference applicability (valid time) and knowledge/publication availability (known time) are distinct; do not retroactively expose revised evidence to an earlier as-of date. Unknown known_at -> DEFER strict as-of certification."
+    },
+    {
+      "id": "R07",
+      "logic": "Do not treat 37.20 vs 37.04 surveyed reference change or 2.31575 vs 2.73 leveling difference as proven sensor errors; do not conflate old and modern benchmarks."
+    },
+    {
+      "id": "R08",
+      "logic": "Reported staff and bubbler readings must have compatible timestamps/timezone and measurement references before a numeric error comparison is accepted."
+    },
+    {
+      "id": "R09",
+      "logic": "All gates must emit same schema: decision, reason_codes, claim_scope, source_ids, evidence_timestamp_status, reference_version, and runtime; no concealed truth may enter input."
+    },
+    {
+      "id": "R10",
+      "logic": "G2 and G3 use same facts and normalized policy logic; any disagreement triggers defect investigation rather than ontology superiority attribution."
+    }
+  ],
+  "comparators": {
+    "G0": "Finite-numeric-only check on supplied value; cannot process identity, source, datum, time-validity, instrument evidence.",
+    "G1": "Metadata-aware procedural checks of source, series, unit, declared reference and hash. Receives full evidence snapshot but does not execute temporal/event validity logic.",
+    "G2": "Time-aware procedural validator using event-validity, as-of knowledge, source/correction links, and reference uncertainty.",
+    "G3": "RDF SOSA/PROV/SHACL and equivalent explicit time/source checks; same normalized facts, rules and adaptations as G2."
+  },
+  "validation_levels": [
+    "DOCUMENTARY_POLICY",
+    "SYNTHETIC_POLICY",
+    "SOURCE_POLICY_CONTROL",
+    "INDEPENDENT_PHYSICAL_TRUTH_IF_AVAILABLE"
+  ],
+  "statistical_policy": "Always publish counts by evidence event; no population sensor-accuracy claim from 7 events; cluster by event/station; no pooled independence assumption; external adjudication needed for empirical real-world correctness.",
+  "freeze_mutation_rule": "Any material policy, case list, comparator, metric or analysis change after first Phase 22 scoring requires new version and linked deviation note; retain this original release."
+}

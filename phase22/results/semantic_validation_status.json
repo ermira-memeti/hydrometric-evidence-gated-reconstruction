@@ -1,0 +1,14 @@
+{
+  "rdf_triples": 1227,
+  "rdf_syntax": "Turtle, RDFLib",
+  "source_predicates": [
+    "prov:wasDerivedFrom",
+    "sosa:Observation",
+    "PROV Entity"
+  ],
+  "subset_cardinality_errors": 0,
+  "shacl_engine": "NOT_RUN_PYSHACL_UNAVAILABLE",
+  "not_standards_complete": true,
+  "reason_codes_validated": true,
+  "schema": "frozen_decision_output_schema_v1.json"
+}

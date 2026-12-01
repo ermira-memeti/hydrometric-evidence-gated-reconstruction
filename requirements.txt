@@ -1,0 +1,11 @@
+# Minimal core replay / plotting requirements; unpinned versions for portability.
+# Record environment versions when archiving a formal reproducibility release.
+numpy>=1.26,<3
+pandas>=2.0,<3
+scipy>=1.11,<2
+matplotlib>=3.7,<4
+rdflib>=7.0,<8
+# The following are needed only for Phase 22 code (requires authorized original sources).
+openpyxl>=3.1,<4
+PyMuPDF>=1.24,<2
+jsonschema>=4.0,<5

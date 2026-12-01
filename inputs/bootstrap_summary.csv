@@ -1,0 +1,8 @@
+metric,observed_equal_station,bootstrap_2_5,bootstrap_97_5,replicates,seed,resampling_unit,station_weights,n_stations,n_blocks_per_station
+adaptive,0.060519229209546554,0.05513965267749428,0.06637526793474248,2000,20261109,5-day contiguous blocks within station,equal,5,6
+pchip,0.08365533459998117,0.07632652443603004,0.0909542166036466,2000,20261109,5-day contiguous blocks within station,equal,5,6
+localtrend,0.055398934695930845,0.05009339272688594,0.06065061510140885,2000,20261109,5-day contiguous blocks within station,equal,5,6
+adaptive_minus_pchip,-0.02313610539043462,-0.030647825330271022,-0.015659182223066143,2000,20261109,5-day contiguous blocks within station,equal,5,6
+adaptive_minus_localtrend,0.00512029451361571,3.100492556807958e-05,0.010213870027678295,2000,20261109,5-day contiguous blocks within station,equal,5,6
+adaptive_coverage,0.9391666666666666,0.9185665954415955,0.9579196047008548,2000,20261109,5-day contiguous blocks within station,equal,5,6
+adaptive_acceptance,0.46125,0.43860684818481843,0.48450380850895886,2000,20261109,5-day contiguous blocks within station,equal,5,6

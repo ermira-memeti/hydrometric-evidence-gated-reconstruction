@@ -1,0 +1,34 @@
+{
+  "protocol_id": "P4-PH22-2026-12-01-V1",
+  "version": "1.0.0",
+  "date_frozen": "2026-12-01",
+  "freeze_type": "INTERNAL_POST_EVIDENCE_REVIEW_PRE_METHOD_SCORING",
+  "externally_preregistered": false,
+  "phase22_gate_scoring_performed": false,
+  "expected_counts": {
+    "documentary_events": 7,
+    "documentary_tasks": 13,
+    "positive_controls": 12,
+    "synthetic_tests": 10,
+    "task_total": 35,
+    "source_documents": 9
+  },
+  "frozen_files_sha256": {
+    "P4_Phase22_Frozen_Experimental_Protocol_v1.0.docx": "840d5e1c9bffd58ec8aa62e61a3d5585f740edc67118b340337d194fad0691ea",
+    "P4_Phase22_Frozen_Experimental_Protocol_v1.0.pdf": "5c5c80d98c05a0f32d6ec520b2fa771bfedcff2032b9a623b40281f369c0d948",
+    "P4_Phase22_Frozen_Experimental_Protocol_v1.0.md": "33d75a95772cc7b9ec5f048a2e1654093605d5e93664f78df9fbd6609433ae34",
+    "README.md": "ac397599e14226a242f29c285e86a9537fcd19231ad0eda4a68d52f9fd28e867",
+    "real_evidence_registry_v1.csv": "47a88cffcfdb356c9622a7b992e6b3828fe1af4dc529a4cb2a7738cc25094cb3",
+    "claim_task_register_v1.csv": "6e944a8e5402d5f8a40f99e98614a17c857b1d3019fa66f49be09329b7c5166c",
+    "source_registry_v1.csv": "0b18f6569bc52d08fd59cec52b0dfee7882c565b9dc6a7d7741cdc77be97646e",
+    "policy_rules_v1.json": "67ca9111037c5e12697d2ec2ac99d78ef6cc98d5f1cf3ddb6089d1212370a42d",
+    "decision_output_schema_v1.json": "b1ec40a41eb6d0af9a0d0530994a3c5ed426cb113cd2900c35d717be819a930f",
+    "blind_adjudication_blank_v1.csv": "159c1560e60e006c9df76280f3451f0f9cbc8cd314a79d70883fbb8c090907ea",
+    "verify_freeze.py": "802824a03e513ab3b55ec18345d1dd4881c5a2716fe0a1b8cecf57530dc06e8f"
+  },
+  "notes": [
+    "User-supplied station source files are not bundled; source_registry_v1.csv contains original archive/member SHA-256 hashes.",
+    "Policy label agreement is not independent physical ground truth.",
+    "This manifest does not create a trusted third-party timestamp."
+  ]
+}

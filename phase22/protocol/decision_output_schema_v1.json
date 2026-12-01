@@ -1,0 +1,26 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "urn:paper4:phase22:decision-schema:v1",
+  "title": "Phase 22 validation output row",
+  "description": "Machine-readable output for each G0-G3 gate. NOT_ASSESSED is an evaluation-only status, not an admissibility decision.",
+  "type": "object",
+  "required": ["task_id", "gate", "requested_claim", "claim_scope", "decision", "reason_codes", "used_source_ids", "reference_version", "evidence_valid_at", "evidence_known_at", "runtime_ms", "error_if_any"],
+  "properties": {
+    "task_id": {"type": "string", "minLength": 1},
+    "gate": {"enum": ["G0", "G1", "G2", "G3"]},
+    "requested_claim": {"type": "string"},
+    "claim_scope": {"enum": ["ORIGINAL_STAGE", "RECONSTRUCTED_STAGE", "ABSOLUTE_ELEVATION", "DATUM_ASSERTION", "QUALITY_EVENT", "ERROR_EVALUATION"]},
+    "decision": {"enum": ["ACCEPT_LOCAL_STAGE", "ACCEPT_ABSOLUTE_ELEVATION", "QUALIFY", "DEFER"]},
+    "reason_codes": {"type": "array", "items": {"type": "string"}, "uniqueItems": true},
+    "used_source_ids": {"type": "array", "items": {"type": "string"}, "uniqueItems": true},
+    "reference_version": {"type": ["string", "null"]},
+    "evidence_valid_at": {"type": ["string", "null"], "description": "ISO 8601 or UNKNOWN where not established"},
+    "evidence_known_at": {"type": ["string", "null"], "description": "ISO 8601 or UNKNOWN; do not treat document edit date as proof of public availability"},
+    "runtime_ms": {"type": "number", "minimum": 0},
+    "error_if_any": {"type": ["string", "null"]}
+  },
+  "additionalProperties": false,
+  "allOf": [
+    {"if": {"properties": {"decision": {"enum": ["QUALIFY", "DEFER"]}}}, "then": {"properties": {"reason_codes": {"minItems": 1}}}}
+  ]
+}
