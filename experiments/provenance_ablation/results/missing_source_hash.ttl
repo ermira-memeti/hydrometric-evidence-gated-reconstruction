@@ -1,0 +1,38 @@
+@prefix ex: <https://example.org/paper4/phase20-ablation/> .
+@prefix prov: <http://www.w3.org/ns/prov#> .
+@prefix sosa: <http://www.w3.org/ns/sosa/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://example.org/paper4/phase20-ablation/reconstruction/NOAA%7C8518750%7C2025-05-01%7C30> a ex:Reconstruction ;
+    prov:wasDerivedFrom <https://example.org/paper4/phase20-ablation/observation/NOAA%3A8518750%3A2025-05-01T01%3A54%3A00%2B00%3A00>,
+        <https://example.org/paper4/phase20-ablation/observation/NOAA%3A8518750%3A2025-05-01T02%3A30%3A00%2B00%3A00> .
+
+<https://example.org/paper4/phase20-ablation/observation/NOAA%3A8518750%3A2025-05-01T01%3A54%3A00%2B00%3A00> a sosa:Observation ;
+    prov:wasDerivedFrom <https://example.org/paper4/phase20-ablation/source/raw%2FNOAA%2F8518750_2025-05-01_2025-05-15.json> ;
+    sosa:hasSimpleResult 7.86e-01 ;
+    sosa:resultTime "2025-05-01T01:54:00+00:00"^^xsd:dateTime ;
+    ex:observedQuantity "tidal_water_level" ;
+    ex:provider "NOAA" ;
+    ex:recordKey "NOAA:8518750:2025-05-01T01:54:00+00:00" ;
+    ex:seriesId "NOAA|8518750" ;
+    ex:sourceFile "raw/NOAA/8518750_2025-05-01_2025-05-15.json" ;
+    ex:sourceUrl "https://api.tidesandcurrents.noaa.gov/api/prod/datagetter?begin_date=20250501&end_date=20250515&station=8518750&product=water_level&datum=MSL&units=metric&time_zone=gmt&format=json&application=Paper4Phase20Hydrometry" ;
+    ex:stationId "8518750" ;
+    ex:unitCode "m" ;
+    ex:verticalReference "NOAA:8518750:MSL" .
+
+<https://example.org/paper4/phase20-ablation/observation/NOAA%3A8518750%3A2025-05-01T02%3A30%3A00%2B00%3A00> a sosa:Observation ;
+    prov:wasDerivedFrom <https://example.org/paper4/phase20-ablation/source/raw%2FNOAA%2F8518750_2025-05-01_2025-05-15.json> ;
+    sosa:hasSimpleResult 8.95e-01 ;
+    sosa:resultTime "2025-05-01T02:30:00+00:00"^^xsd:dateTime ;
+    ex:observedQuantity "tidal_water_level" ;
+    ex:provider "NOAA" ;
+    ex:recordKey "NOAA:8518750:2025-05-01T02:30:00+00:00" ;
+    ex:seriesId "NOAA|8518750" ;
+    ex:sourceFile "raw/NOAA/8518750_2025-05-01_2025-05-15.json" ;
+    ex:sourceSha "0eaf5aba827254e6a6741d67d646ce98077d34f883546146cb53c12dca8b4cfa" ;
+    ex:sourceUrl "https://api.tidesandcurrents.noaa.gov/api/prod/datagetter?begin_date=20250501&end_date=20250515&station=8518750&product=water_level&datum=MSL&units=metric&time_zone=gmt&format=json&application=Paper4Phase20Hydrometry" ;
+    ex:stationId "8518750" ;
+    ex:unitCode "m" ;
+    ex:verticalReference "NOAA:8518750:MSL" .
+

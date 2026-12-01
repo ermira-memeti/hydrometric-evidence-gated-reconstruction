@@ -1,0 +1,20 @@
+@prefix sh: <http://www.w3.org/ns/shacl#> .
+@prefix sosa: <http://www.w3.org/ns/sosa/> .
+@prefix prov: <http://www.w3.org/ns/prov#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix ex: <https://example.org/paper4/phase20-ablation/> .
+ex:ObservationProfile a sh:NodeShape ;
+    sh:targetClass sosa:Observation ;
+    sh:property [sh:path ex:recordKey ; sh:minCount 1] ;
+    sh:property [sh:path ex:provider ; sh:minCount 1] ;
+    sh:property [sh:path ex:stationId ; sh:minCount 1] ;
+    sh:property [sh:path ex:seriesId ; sh:minCount 1] ;
+    sh:property [sh:path ex:verticalReference ; sh:minCount 1] ;
+    sh:property [sh:path ex:observedQuantity ; sh:minCount 1] ;
+    sh:property [sh:path ex:unitCode ; sh:minCount 1] ;
+    sh:property [sh:path ex:sourceSha ; sh:minCount 1] ;
+    sh:property [sh:path ex:sourceUrl ; sh:minCount 1] ;
+    sh:property [sh:path ex:sourceFile ; sh:minCount 1] ;
+    sh:property [sh:path sosa:resultTime ; sh:minCount 1 ; sh:datatype xsd:dateTime] ;
+    sh:property [sh:path sosa:hasSimpleResult ; sh:minCount 1 ; sh:datatype xsd:double] ;
+    sh:property [sh:path prov:wasDerivedFrom ; sh:minCount 1] .

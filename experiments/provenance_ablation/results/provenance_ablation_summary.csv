@@ -1,0 +1,5 @@
+scenario,n,expected,numeric_only_correct,procedural_correct,rdf_structural_only_correct,rdf_full_local_correct,numeric_only_allow,procedural_allow,rdf_structural_only_allow,rdf_full_local_allow
+BASE,576,ALLOW,576,576,576,576,576,576,576,576
+MISSING_SOURCE_HASH,576,DEFER,0,576,576,576,576,0,0,0
+WRONG_MEASUREMENT_SERIES,576,DEFER,0,576,0,576,576,0,576,0
+INCOMPATIBLE_VERTICAL_REFERENCE,576,DEFER,0,576,0,576,576,0,576,0

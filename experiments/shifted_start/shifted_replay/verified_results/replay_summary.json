@@ -1,0 +1,42 @@
+{
+  "harmonic": {
+    "windows": 566,
+    "mean_normalized_mae": 0.2653358113913115,
+    "mean_max_absolute_error_in_original_units_NOT_COMPARABLE": null
+  },
+  "linear": {
+    "windows": 566,
+    "mean_normalized_mae": 0.10675842675766245,
+    "mean_max_absolute_error_in_original_units_NOT_COMPARABLE": null
+  },
+  "pchip": {
+    "windows": 566,
+    "mean_normalized_mae": 0.0887393969233753,
+    "mean_max_absolute_error_in_original_units_NOT_COMPARABLE": null
+  },
+  "persistence": {
+    "windows": 566,
+    "mean_normalized_mae": 0.25112022227375863,
+    "mean_max_absolute_error_in_original_units_NOT_COMPARABLE": null
+  },
+  "adaptive": {
+    "windows": 566,
+    "mean_normalized_mae": 0.06551507150912916,
+    "whole_gap_covered": 533,
+    "coverage_percent": 94.1696113074205,
+    "accepted": 244,
+    "accepted_percent": 43.109540636042404,
+    "accepted_over_tolerance": 7
+  },
+  "archive": {
+    "raw_source_files": 26,
+    "verified_raw_files": 26,
+    "verified_frozen_inputs": 8,
+    "raw_observations": 27242,
+    "usable_observations": 27241,
+    "eligible_windows": 566,
+    "excluded_windows": 34,
+    "hidden_target_invariance_tests": 15,
+    "hidden_target_invariance_passed": 15
+  }
+}
