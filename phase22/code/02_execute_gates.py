@@ -52,7 +52,7 @@ def g0(d):
  return ('ACCEPT_ABSOLUTE_ELEVATION' if d['claim_scope']=='ABSOLUTE_ELEVATION' else 'ACCEPT_LOCAL_STAGE'),[]
 
 def g1(d):
- # Deliberately never reads as_of_time, known_at, valid_from, applicable_reference.
+ # Static gate omits as_of_time, known_at and valid_from; declared reference IDs are compared without time inference.
  bad=reason_check(d)
  if bad:return 'DEFER',[bad]
  intent=d['intent'];status=d['event_status']

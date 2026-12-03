@@ -1,0 +1,11 @@
+{
+  "mode": "PUBLIC_DERIVED_FACTS_NOT_DOCUMENT_REVERIFICATION",
+  "source_original_snapshot_sha256": "21f43c8dc5e3ee998968ef0e450a1ea568eb5453d62e401f7c2bf16f9cd54853",
+  "released_snapshot_sha256": "49f04cec790e0942bba18a012635ac0183594dd70ea3386b0f7d2eb1fb60a6c0",
+  "omitted_fields": [
+    "original evidence_note prose replaced with generic audit note"
+  ],
+  "numerical_and_decision_input_fields_unchanged": true,
+  "source_integrity_fields": "Historical researcher-verified attributes; no original PDF extraction occurs in public replay",
+  "n_tasks": 35
+}
