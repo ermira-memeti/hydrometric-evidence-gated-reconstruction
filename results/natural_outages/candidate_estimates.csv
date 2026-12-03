@@ -1,0 +1,3 @@
+outage_id,timestamp_utc,candidate_estimate_ft,halfwidth_ft,issued,is_sensor_observation,ground_truth_ft,absolute_error_ft
+POTOMAC-MAY2025-059,2025-05-25T17:15:00+00:00,4.6033333333333335,0.03597883597880025,True,False,,
+POTOMAC-MAY2025-059,2025-05-25T17:30:00+00:00,4.596666666666667,0.03597883597880025,True,False,,

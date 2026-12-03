@@ -1,0 +1,10 @@
+{
+  "status": "completed",
+  "n_cases": 360,
+  "cohort": "same May2025 coastal subset; not new holdout",
+  "interpolation": "linear residual between immediate visible boundaries",
+  "uncertainty": "not calibrated; no acceptance or coverage claim for this added comparator",
+  "target_inputs": "none",
+  "prediction_manifest_sha256": "8d111ef479ccfda0eab6b3a00431fdef0235eb6cdd2e6581894526641588a735",
+  "point_reference": "archived observed values; no independent physical reference"
+}

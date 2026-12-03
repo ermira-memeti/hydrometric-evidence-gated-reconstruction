@@ -1,0 +1,40 @@
+{
+  "missing_slots": 118,
+  "consecutive_outages": 82,
+  "attempted_outages": 1,
+  "issued_outages": 1,
+  "issued_estimated_slots": 2,
+  "deferred_slots": 116,
+  "accuracy_assessed": false,
+  "coverage_assessed": false,
+  "calibration_transfer_validated_for_natural_outages": false,
+  "decision_policy": "posthoc_application_of_030_conservative_frozen_gate_with_strict_duration_and_context_support",
+  "sources": [
+    {
+      "path": "raw/USGS/USGS-01646500_2025-05-01_2025-05-07_page001.json",
+      "sha256": "7bc1d5e8745651b471ace6c60b60930d412b21b02dd7685ecc335ae8011772db",
+      "url": "https://api.waterdata.usgs.gov/ogcapi/v1/collections/continuous/items?f=json&monitoring_location_id=USGS-01646500&parameter_code=00065&datetime=2025-05-01T00%3A00%3A00Z%2F2025-05-07T23%3A59%3A59Z&limit=1000"
+    },
+    {
+      "path": "raw/USGS/USGS-01646500_2025-05-08_2025-05-14_page001.json",
+      "sha256": "d9ac6cf04125f4e7855167a7b6ee0ddd65fd39b0beff1672ceb1b27f9137536f",
+      "url": "https://api.waterdata.usgs.gov/ogcapi/v1/collections/continuous/items?f=json&monitoring_location_id=USGS-01646500&parameter_code=00065&datetime=2025-05-08T00%3A00%3A00Z%2F2025-05-14T23%3A59%3A59Z&limit=1000"
+    },
+    {
+      "path": "raw/USGS/USGS-01646500_2025-05-15_2025-05-21_page001.json",
+      "sha256": "dd096488e44193f632d973284f8db4a6b9e2fc3b5d8c702877f7fa2b1ec15ed8",
+      "url": "https://api.waterdata.usgs.gov/ogcapi/v1/collections/continuous/items?f=json&monitoring_location_id=USGS-01646500&parameter_code=00065&datetime=2025-05-15T00%3A00%3A00Z%2F2025-05-21T23%3A59%3A59Z&limit=1000"
+    },
+    {
+      "path": "raw/USGS/USGS-01646500_2025-05-22_2025-05-28_page001.json",
+      "sha256": "8f9c9a2b03788442bd2a3d2f793f90b5a59c1e80a8902d0c6ecd51ed48e29879",
+      "url": "https://api.waterdata.usgs.gov/ogcapi/v1/collections/continuous/items?f=json&monitoring_location_id=USGS-01646500&parameter_code=00065&datetime=2025-05-22T00%3A00%3A00Z%2F2025-05-28T23%3A59%3A59Z&limit=1000"
+    },
+    {
+      "path": "raw/USGS/USGS-01646500_2025-05-29_2025-05-30_page001.json",
+      "sha256": "202120c057399dfd7094037a671b4653190926e8856a1030bba0bc1c7bb68be3",
+      "url": "https://api.waterdata.usgs.gov/ogcapi/v1/collections/continuous/items?f=json&monitoring_location_id=USGS-01646500&parameter_code=00065&datetime=2025-05-29T00%3A00%3A00Z%2F2025-05-30T23%3A59%3A59Z&limit=1000"
+    }
+  ],
+  "warning": "Candidates and issued estimates are distinct from archived sensor observations; no physical-truth claim is made."
+}
