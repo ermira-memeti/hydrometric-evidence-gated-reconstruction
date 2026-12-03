@@ -1,0 +1,8 @@
+                            method   n  mean_nmae_equal_station  mean_nmae_equal_gap  median_nmae  p90_nmae
+                          adaptive 360                 0.043835             0.043835     0.022758  0.107642
+                          harmonic 360                 0.065533             0.065533     0.051581  0.127934
+                            linear 360                 0.110390             0.110390     0.029583  0.353396
+                        localtrend 360                 0.035605             0.035605     0.016645  0.097977
+official_tide_plus_linear_residual 360                 0.019087             0.019087     0.014807  0.040980
+                             pchip 360                 0.078453             0.078453     0.020428  0.260530
+                       persistence 360                 0.313907             0.313907     0.169310  0.738015

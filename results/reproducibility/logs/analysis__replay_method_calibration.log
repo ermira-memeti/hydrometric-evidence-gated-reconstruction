@@ -1,0 +1,8 @@
+P19 historical observed 25531 raw files 14
+FROZEN QUANTILE CHECKS 20 max_error 4.288569499522055e-12
+              n      nmae  coverage  accepted
+method                                       
+localtrend  576  0.057097  0.934028       265
+pchip       576  0.086379  0.939236       250
+METHOD localtrend accepted 265 accepted_over_tol 4 mean norm interval width 1.675604374743389
+METHOD pchip accepted 250 accepted_over_tol 4 mean norm interval width 3.1231130775834504

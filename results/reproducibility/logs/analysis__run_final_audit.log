@@ -1,0 +1,54 @@
+{
+  "scheduled_windows": 600,
+  "eligible_windows": 576,
+  "excluded_windows": 24,
+  "source_series": 5,
+  "covered_windows": 541,
+  "whole_gap_coverage_pct": 93.92361111111111,
+  "accepted_windows": 258,
+  "accepted_rate_pct": 44.791666666666664,
+  "abstentions": 318,
+  "accepted_over_primary_tolerance": 10,
+  "accepted_over_secondary_tolerance": 4,
+  "accepted_over_primary_tolerance_pct": 3.875968992248062,
+  "accepted_nmae_mean": 0.013791706781765039,
+  "rejected_nmae_mean": 0.10174056036582255,
+  "method_nmae_pooled": {
+    "persistence": 0.25473592214488233,
+    "linear": 0.10380783234587347,
+    "pchip": 0.08637894977854116,
+    "harmonic": 0.26461616964189966,
+    "adaptive": 0.06234680303129679,
+    "localtrend": 0.05709692143955842
+  },
+  "relative_adaptive_vs_pchip_pct": 27.821763067110822,
+  "stations_adaptive_better_pchip": 5,
+  "stations_accepted_ge_20pct": 4,
+  "stations_ge_20pct_and_accepted_risk_le_10pct": 4,
+  "phase22_tasks": 35,
+  "phase22_decisions": 140,
+  "shifted_eligible": 566,
+  "bootstrap_replicates": 2000,
+  "bootstrap_seed": 20261109
+}
+
+STATIONS
+       station   n  adaptive_nmae  pchip_nmae  localtrend_nmae  covered  accepted  over_primary_accepted  adaptive_better_than_pchip  accepted_pct  risk_at_tol
+      8518750 120       0.037379    0.071982         0.032386      113        67                      6                        True     55.833333     8.955224
+      8724580 120       0.064987    0.094505         0.046785      113        55                      0                        True     45.833333     0.000000
+      9414290 120       0.029139    0.068871         0.027643      117        61                      4                        True     50.833333     6.557377
+USGS-01491000 120       0.154433    0.164630         0.155534      108         0                      0                        True      0.000000          NaN
+USGS-01646500  96       0.016657    0.018289         0.014647       90        75                      0                        True     78.125000     0.000000
+
+DURATIONS
+  gap_minutes   n  adaptive_nmae  pchip_nmae  localtrend_nmae  covered  accepted  over_tol_accept  over_tol_hi_accept  accept_pct
+          30 146       0.037703    0.037993         0.036813      144       115                0                   0   78.767123
+          60 146       0.039543    0.040613         0.039329      129       106                0                   0   72.602740
+         180 142       0.082241    0.076765         0.050918      128        28                7                   3   19.718310
+         360 142       0.091238    0.192797         0.102399      140         9                3                   1    6.338028
+
+CALIBRATION
+     method   n     nmae  coverage  accepted  accept_over_tol  mean_normalized_fullwidth
+  adaptive 576 0.062347       541       258               10                   1.996575
+     pchip 576 0.086379       541       250                4                   3.123113
+localtrend 576 0.057097       538       265                4                   1.675604

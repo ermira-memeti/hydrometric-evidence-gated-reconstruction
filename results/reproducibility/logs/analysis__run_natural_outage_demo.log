@@ -1,0 +1,13 @@
+{
+  "missing_slots": 118,
+  "consecutive_outages": 82,
+  "attempted_outages": 1,
+  "issued_outages": 1,
+  "issued_estimated_slots": 2,
+  "deferred_slots": 116,
+  "accuracy_assessed": false,
+  "coverage_assessed": false,
+  "calibration_transfer_validated_for_natural_outages": false,
+  "decision_policy": "posthoc_application_of_030_conservative_frozen_gate_with_strict_duration_and_context_support",
+  "warning": "Candidates and issued estimates are distinct from archived sensor observations; no physical-truth claim is made."
+}

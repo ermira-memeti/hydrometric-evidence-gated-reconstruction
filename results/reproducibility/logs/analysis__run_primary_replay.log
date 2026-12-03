@@ -1,0 +1,56 @@
+SUMMARY {
+  "harmonic": {
+    "windows": 576,
+    "mean_normalized_mae": 0.2646161696418842,
+    "mean_max_absolute_error_in_original_units_NOT_COMPARABLE": null
+  },
+  "linear": {
+    "windows": 576,
+    "mean_normalized_mae": 0.10380783234586671,
+    "mean_max_absolute_error_in_original_units_NOT_COMPARABLE": null
+  },
+  "pchip": {
+    "windows": 576,
+    "mean_normalized_mae": 0.08637894977854221,
+    "mean_max_absolute_error_in_original_units_NOT_COMPARABLE": null
+  },
+  "persistence": {
+    "windows": 576,
+    "mean_normalized_mae": 0.25473592214486485,
+    "mean_max_absolute_error_in_original_units_NOT_COMPARABLE": null
+  },
+  "adaptive": {
+    "windows": 576,
+    "mean_normalized_mae": 0.06234680303129614,
+    "whole_gap_covered": 541,
+    "coverage_percent": 93.92361111111111,
+    "accepted": 258,
+    "accepted_percent": 44.79166666666667,
+    "accepted_over_tolerance": 10
+  },
+  "archive": {
+    "raw_source_files": 26,
+    "verified_raw_files": 26,
+    "verified_frozen_inputs": 8,
+    "raw_observations": 27242,
+    "usable_observations": 27241,
+    "eligible_windows": 576,
+    "excluded_windows": 24,
+    "hidden_target_invariance_tests": 15,
+    "hidden_target_invariance_passed": 15
+  }
+}
+BY STATION
+       station  eligible  normalized_mae  covered  accepted
+      8518750       120        0.037379      113        67
+      8724580       120        0.064987      113        55
+      9414290       120        0.029139      117        61
+USGS-01491000       120        0.154433      108         0
+USGS-01646500        96        0.016657       90        75
+BY DURATION
+  gap_minutes  eligible  normalized_mae  covered  accepted
+          30       146        0.037703      144       115
+          60       146        0.039543      129       106
+         180       142        0.082241      128        28
+         360       142        0.091238      140         9
+EXCLUSIONS Counter({'USGS|USGS-01646500|8a83eb3a3cbc4087b0c201cf07c0c76d': 24})

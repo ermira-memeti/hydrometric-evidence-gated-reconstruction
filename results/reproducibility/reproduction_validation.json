@@ -1,0 +1,466 @@
+{
+  "status": "PASS",
+  "started_utc": "2026-12-03T12:42:33.121762+00:00",
+  "python": "3.12.16 (main, Oct 26 2026, 14:08:45) [Clang 23.1.3 ]",
+  "platform": "Linux-6.18.64-x86_64-with-glibc2.41",
+  "analysis_status": "REPLAY_OF_ARCHIVED_EXPERIMENTS_AND_ADDITIONAL_PERIOD",
+  "legacy_gate": "station quantiles; normalized halfwidth <= 0.15",
+  "phase22_mode": "RELEASED_STRUCTURED_SNAPSHOTS",
+  "steps": [
+    {
+      "script": "analysis/run_primary_replay.py",
+      "script_sha256": "6bd20cd7437e8a1b47c45487eac99b3750270cc7e06a471b921174f4ac400018",
+      "arguments": [],
+      "elapsed_seconds": 7.908,
+      "exit_code": 0,
+      "log": "logs/analysis__run_primary_replay.log"
+    },
+    {
+      "script": "analysis/replay_method_calibration.py",
+      "script_sha256": "e05e26d35134741a845e1beabfde90f82485483581718e34bce0b2422b191b5f",
+      "arguments": [],
+      "elapsed_seconds": 12.972,
+      "exit_code": 0,
+      "log": "logs/analysis__replay_method_calibration.log"
+    },
+    {
+      "script": "analysis/bootstrap_recheck/run_step1e_bootstrap.py",
+      "script_sha256": "75f551b4107105a5aca1f30ceeeba0d53b8f57c93d593e53ecdb9dc407f2a89c",
+      "arguments": [],
+      "elapsed_seconds": 1.494,
+      "exit_code": 0,
+      "log": "logs/analysis__bootstrap_recheck__run_step1e_bootstrap.log"
+    },
+    {
+      "script": "analysis/run_crossed_start_exploratory.py",
+      "script_sha256": "a1f78aa513bab03644d4f1f0107ab185ab8c159f49656c9f8a62b971f50f47ea",
+      "arguments": [],
+      "elapsed_seconds": 9.977,
+      "exit_code": 0,
+      "log": "logs/analysis__run_crossed_start_exploratory.log"
+    },
+    {
+      "script": "experiments/shifted_start/shifted_replay/run_shifted.py",
+      "script_sha256": "c66d95e6dcae00417e2837eed345724350f2cb0e10d0df590e965127912c9029",
+      "arguments": [],
+      "elapsed_seconds": 7.478,
+      "exit_code": 0,
+      "log": "logs/experiments__shifted_start__shifted_replay__run_shifted.log"
+    },
+    {
+      "script": "experiments/shifted_start/check_shifted_comparison.py",
+      "script_sha256": "0939786ef412f793ebb2d82680ff8bf85af1587e430a0788fe03de9581847d13",
+      "arguments": [],
+      "elapsed_seconds": 0.278,
+      "exit_code": 0,
+      "log": "logs/experiments__shifted_start__check_shifted_comparison.log"
+    },
+    {
+      "script": "experiments/provenance_ablation/run_phase20_provenance_ablation.py",
+      "script_sha256": "7a3ca94c2f72102351b247d808b299782ef25ceeeade32c2312a0d77d8129027",
+      "arguments": [],
+      "elapsed_seconds": 14.647,
+      "exit_code": 0,
+      "log": "logs/experiments__provenance_ablation__run_phase20_provenance_ablation.log"
+    },
+    {
+      "script": "experiments/provenance_ablation/test_ablation_guards.py",
+      "script_sha256": "2f2f644285f8e0cf34cbb4df6db2b083ca40079dfc31a992a5cf79664c4bf077",
+      "arguments": [],
+      "elapsed_seconds": 11.615,
+      "exit_code": 0,
+      "log": "logs/experiments__provenance_ablation__test_ablation_guards.log"
+    },
+    {
+      "script": "phase22/code/02_execute_gates.py",
+      "script_sha256": "ec69fa7c974377435214bcf0c8b5969b8804f47203eac60beb724bd302376677",
+      "arguments": [],
+      "elapsed_seconds": 12.469,
+      "exit_code": 0,
+      "log": "logs/phase22__code__02_execute_gates.log"
+    },
+    {
+      "script": "phase22/code/03_score_and_report.py",
+      "script_sha256": "e6cde79f65def6f3cb083a2e377b38512a718637f627de24fc6f528797a72211",
+      "arguments": [],
+      "elapsed_seconds": 0.047,
+      "exit_code": 0,
+      "log": "logs/phase22__code__03_score_and_report.log"
+    },
+    {
+      "script": "analysis/run_final_audit.py",
+      "script_sha256": "3b0b92c507026d2ef5899057d3ef865bd700766225c3288334fd6a8aa734f523",
+      "arguments": [],
+      "elapsed_seconds": 0.974,
+      "exit_code": 0,
+      "log": "logs/analysis__run_final_audit.log"
+    },
+    {
+      "script": "analysis/make_extra_figures.py",
+      "script_sha256": "c97865623a211befdc749e5c4cd65c8ac682a851dffccabb911fcbc3116da63f",
+      "arguments": [],
+      "elapsed_seconds": 0.872,
+      "exit_code": 0,
+      "log": "logs/analysis__make_extra_figures.log"
+    },
+    {
+      "script": "analysis/run_natural_outage_demo.py",
+      "script_sha256": "2ef31bd65ba7721d39cd4dab043e4f721f9ea925b7b9f6bd8478ee8546c11e9c",
+      "arguments": [
+        "--output",
+        "./natural_outages"
+      ],
+      "elapsed_seconds": 0.409,
+      "exit_code": 0,
+      "log": "logs/analysis__run_natural_outage_demo.log"
+    },
+    {
+      "script": "analysis/run_historical_audit.py",
+      "script_sha256": "d24a64beb0f0638966f74fad23241c89ab83701924fc94fd886906b5ff5a89ce",
+      "arguments": [
+        "--repo",
+        "work",
+        "--output",
+        "work/results/historical_audit"
+      ],
+      "elapsed_seconds": 17.766,
+      "exit_code": 0,
+      "log": "logs/analysis__run_historical_audit.log"
+    },
+    {
+      "script": "analysis/run_statistical_revision.py",
+      "script_sha256": "f9b9b68091151fbaca0afa9621a93a62fc41a267fccf47c2fc542f7bd34f5922",
+      "arguments": [
+        "--repo-root",
+        "work",
+        "--output",
+        "work/results/revision"
+      ],
+      "elapsed_seconds": 3.865,
+      "exit_code": 0,
+      "log": "logs/analysis__run_statistical_revision.log"
+    },
+    {
+      "script": "analysis/run_noaa_residual_baseline.py",
+      "script_sha256": "63a67283a750c990c0baa231225ae0ffacbf136207567de77f0920d7511450f4",
+      "arguments": [
+        "--repo",
+        "work",
+        "--output",
+        "work/results/noaa_residual"
+      ],
+      "elapsed_seconds": 5.987,
+      "exit_code": 0,
+      "log": "logs/analysis__run_noaa_residual_baseline.log"
+    },
+    {
+      "script": "analysis/run_additional_period_cadence.py",
+      "script_sha256": "09623a02e7dd858f725214fe67216aeac0ebc361759d339431e87dbd94a9c39d",
+      "arguments": [
+        "evaluate",
+        "--mode",
+        "aligned",
+        "--repo",
+        "work",
+        "--output",
+        "work/results/additional_period_aligned"
+      ],
+      "elapsed_seconds": 21.067,
+      "exit_code": 0,
+      "log": "logs/analysis__run_additional_period_cadence__aligned.log"
+    },
+    {
+      "script": "analysis/run_additional_period_cadence.py",
+      "script_sha256": "09623a02e7dd858f725214fe67216aeac0ebc361759d339431e87dbd94a9c39d",
+      "arguments": [
+        "evaluate",
+        "--mode",
+        "strict",
+        "--repo",
+        "work",
+        "--output",
+        "work/results/additional_period_strict"
+      ],
+      "elapsed_seconds": 20.868,
+      "exit_code": 0,
+      "log": "logs/analysis__run_additional_period_cadence__strict.log"
+    },
+    {
+      "script": "analysis/verify_additional_period.py",
+      "script_sha256": "b3217e5711fa7eadd9b6eae3a6a83825c8eec49427b6295d9561d7933f90abc2",
+      "arguments": [
+        "--repo",
+        "work",
+        "--results",
+        "work/results"
+      ],
+      "elapsed_seconds": 10.608,
+      "exit_code": 0,
+      "log": "logs/analysis__verify_additional_period.log"
+    }
+  ],
+  "comparisons": [
+    {
+      "reference": "inputs/phase20_all_methods.csv",
+      "generated": "work/analysis/verified_results/phase20_all_methods.csv",
+      "rows": 2304,
+      "compared_columns": [
+        "normalized_mae",
+        "max_abs_error",
+        "halfwidth",
+        "accepted_primary_gate",
+        "covered_whole_gap"
+      ],
+      "maximum_absolute_numeric_difference": 0.0,
+      "status": "MATCH"
+    },
+    {
+      "reference": "inputs/phase21_exploratory_replay_per_case.csv",
+      "generated": "work/analysis/verified_results/phase21_exploratory_replay_per_case.csv",
+      "rows": 1152,
+      "compared_columns": [
+        "normalized_mae",
+        "max_abs_error",
+        "interval_halfwidth",
+        "whole_gap_covered",
+        "accepted"
+      ],
+      "maximum_absolute_numeric_difference": 0.0,
+      "status": "MATCH"
+    },
+    {
+      "reference": "analysis/crossed_results/phase20_frozen_adaptive.csv",
+      "generated": "work/analysis/crossed_results/phase20_frozen_adaptive.csv",
+      "rows": 2294,
+      "compared_columns": [
+        "normalized_mae",
+        "halfwidth",
+        "accepted_primary_gate",
+        "covered_whole_gap"
+      ],
+      "maximum_absolute_numeric_difference": 0.0,
+      "status": "MATCH"
+    },
+    {
+      "reference": "inputs/phase22_case_level_decisions.csv",
+      "generated": "work/phase22/results/case_level_decisions.csv",
+      "rows": 140,
+      "compared_columns": [
+        "decision",
+        "reason_codes",
+        "used_source_ids"
+      ],
+      "maximum_absolute_numeric_difference": 0.0,
+      "status": "MATCH"
+    },
+    {
+      "reference": "results/historical_audit/phase18_method_selection_verification.csv",
+      "generated": "work/results/historical_audit/phase18_method_selection_verification.csv",
+      "rows": 36,
+      "compared_columns": [
+        "chosen_method_replayed",
+        "chosen_method_frozen",
+        "same_method"
+      ],
+      "maximum_absolute_numeric_difference": 0.0,
+      "status": "MATCH"
+    },
+    {
+      "reference": "results/revision/method_summary.csv",
+      "generated": "work/results/revision/method_summary.csv",
+      "rows": 6,
+      "compared_columns": [
+        "n",
+        "mean_nmae_equal_gap",
+        "mean_nmae_equal_station",
+        "median_nmae_equal_gap",
+        "p90_nmae_equal_gap",
+        "wins_vs_pchip",
+        "ties_vs_pchip"
+      ],
+      "maximum_absolute_numeric_difference": 0.0,
+      "status": "MATCH"
+    },
+    {
+      "reference": "results/revision/gate_summary.csv",
+      "generated": "work/results/revision/gate_summary.csv",
+      "rows": 8,
+      "compared_columns": [
+        "n",
+        "covered",
+        "accepted",
+        "accepted_covered",
+        "accepted_primary_exceedances"
+      ],
+      "maximum_absolute_numeric_difference": 0.0,
+      "status": "MATCH"
+    },
+    {
+      "reference": "results/noaa_residual/noaa_residual_summary.csv",
+      "generated": "work/results/noaa_residual/noaa_residual_summary.csv",
+      "rows": 7,
+      "compared_columns": [
+        "n",
+        "mean_nmae_equal_station",
+        "mean_nmae_equal_gap",
+        "median_nmae",
+        "p90_nmae"
+      ],
+      "maximum_absolute_numeric_difference": 0.0,
+      "status": "MATCH"
+    },
+    {
+      "reference": "results/additional_period_aligned/case_scores.csv",
+      "generated": "work/results/additional_period_aligned/case_scores.csv",
+      "rows": 29386,
+      "compared_columns": [
+        "series",
+        "provider",
+        "station",
+        "timestamp_start",
+        "month",
+        "gap_minutes",
+        "gap_samples",
+        "method",
+        "mae",
+        "rmse",
+        "max_abs_error",
+        "nmae",
+        "nrmse",
+        "iqr_training",
+        "visible_scale",
+        "q_conservative",
+        "halfwidth",
+        "normalized_halfwidth",
+        "covered",
+        "accepted",
+        "over_primary",
+        "over_secondary",
+        "unit",
+        "reference",
+        "left_record_id",
+        "right_record_id",
+        "left_source_sha",
+        "right_source_sha"
+      ],
+      "maximum_absolute_numeric_difference": 0.0,
+      "status": "MATCH"
+    },
+    {
+      "reference": "results/additional_period_aligned/excluded_windows.csv",
+      "generated": "work/results/additional_period_aligned/excluded_windows.csv",
+      "rows": 82,
+      "compared_columns": [
+        "reason",
+        "unavailable_required_slots",
+        "first_unavailable"
+      ],
+      "maximum_absolute_numeric_difference": 0.0,
+      "status": "MATCH"
+    },
+    {
+      "reference": "results/additional_period_aligned/method_gate_summary.csv",
+      "generated": "work/results/additional_period_aligned/method_gate_summary.csv",
+      "rows": 7,
+      "compared_columns": [
+        "n",
+        "n_stations_with_cases",
+        "nmae_equal_gap",
+        "nmae_equal_station",
+        "covered",
+        "accepted",
+        "accepted_covered",
+        "accepted_primary_exceedances",
+        "accepted_secondary_exceedances"
+      ],
+      "maximum_absolute_numeric_difference": 0.0,
+      "status": "MATCH"
+    },
+    {
+      "reference": "results/additional_period_strict/case_scores.csv",
+      "generated": "work/results/additional_period_strict/case_scores.csv",
+      "rows": 24129,
+      "compared_columns": [
+        "series",
+        "provider",
+        "station",
+        "timestamp_start",
+        "month",
+        "gap_minutes",
+        "gap_samples",
+        "method",
+        "mae",
+        "rmse",
+        "max_abs_error",
+        "nmae",
+        "nrmse",
+        "iqr_training",
+        "visible_scale",
+        "q_conservative",
+        "halfwidth",
+        "normalized_halfwidth",
+        "covered",
+        "accepted",
+        "over_primary",
+        "over_secondary",
+        "unit",
+        "reference",
+        "left_record_id",
+        "right_record_id",
+        "left_source_sha",
+        "right_source_sha"
+      ],
+      "maximum_absolute_numeric_difference": 0.0,
+      "status": "MATCH"
+    },
+    {
+      "reference": "results/additional_period_strict/excluded_windows.csv",
+      "generated": "work/results/additional_period_strict/excluded_windows.csv",
+      "rows": 833,
+      "compared_columns": [
+        "reason",
+        "unavailable_required_slots",
+        "first_unavailable"
+      ],
+      "maximum_absolute_numeric_difference": 0.0,
+      "status": "MATCH"
+    },
+    {
+      "reference": "results/additional_period_strict/method_gate_summary.csv",
+      "generated": "work/results/additional_period_strict/method_gate_summary.csv",
+      "rows": 7,
+      "compared_columns": [
+        "n",
+        "n_stations_with_cases",
+        "nmae_equal_gap",
+        "nmae_equal_station",
+        "covered",
+        "accepted",
+        "accepted_covered",
+        "accepted_primary_exceedances",
+        "accepted_secondary_exceedances"
+      ],
+      "maximum_absolute_numeric_difference": 0.0,
+      "status": "MATCH"
+    }
+  ],
+  "packages": {
+    "numpy": "2.3.5",
+    "pandas": "2.2.3",
+    "scipy": "1.17.0",
+    "matplotlib": "3.10.8",
+    "rdflib": "7.6.0",
+    "jsonschema": "4.26.0",
+    "PyMuPDF": "1.26.6",
+    "openpyxl": "3.1.5"
+  },
+  "limitations": [
+    "Original Phase21 execution source was not recovered; the included method-calibration replay is an independent reconstruction.",
+    "Phase22 source-free mode reproduces decisions from released researcher-interpreted facts; it does not re-extract or independently adjudicate restricted source documents.",
+    "Phase22 RDF checks are local structural/policy checks, not a complete SHACL processor.",
+    "Timing measurements vary by environment and are not compared byte-for-byte.",
+    "Legacy Phase20 outputs retain the archived 0.15 station gate; corrected 0.30 conservative and station-weighted summaries are separate revision analyses.",
+    "The additional-period aligned-cadence rule was amended after source-quality inspection and before scoring; the strict-cadence analysis is retained as a sensitivity. Replay does not constitute a new blinded evaluation."
+  ],
+  "finished_utc": "2026-12-03T12:45:15.569792+00:00"
+}

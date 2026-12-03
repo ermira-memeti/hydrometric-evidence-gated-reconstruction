@@ -1,0 +1,16 @@
+DATA 576 STATIONS 5 BLOCKS 6 REPLICATES 2000
+EQUAL STATION BOOTSTRAP
+                    metric  observed_equal_station  bootstrap_2_5  bootstrap_97_5  replicates     seed                        resampling_unit station_weights  n_stations  n_blocks_per_station
+                 adaptive                0.060519       0.055140        0.066375        2000 20261109 5-day contiguous blocks within station           equal           5                     6
+                    pchip                0.083655       0.076327        0.090954        2000 20261109 5-day contiguous blocks within station           equal           5                     6
+               localtrend                0.055399       0.050093        0.060651        2000 20261109 5-day contiguous blocks within station           equal           5                     6
+     adaptive_minus_pchip               -0.023136      -0.030648       -0.015659        2000 20261109 5-day contiguous blocks within station           equal           5                     6
+adaptive_minus_localtrend                0.005120       0.000031        0.010214        2000 20261109 5-day contiguous blocks within station           equal           5                     6
+        adaptive_coverage                0.939167       0.918567        0.957920        2000 20261109 5-day contiguous blocks within station           equal           5                     6
+      adaptive_acceptance                0.461250       0.438607        0.484504        2000 20261109 5-day contiguous blocks within station           equal           5                     6
+CALENDAR BLOCK SENSITIVITY
+                    metric  observed_pooled_windows  bootstrap_2_5  bootstrap_97_5  replicates     seed                  resampling_unit          station_weights
+     adaptive_minus_pchip                -0.024032      -0.037283       -0.013145        2000 20261109 5-day shared UTC calendar blocks eligible-window weighted
+adaptive_minus_localtrend                 0.005250       0.000028        0.010578        2000 20261109 5-day shared UTC calendar blocks eligible-window weighted
+        adaptive_coverage                 0.939236       0.932234        0.948011        2000 20261109 5-day shared UTC calendar blocks eligible-window weighted
+      adaptive_acceptance                 0.447917       0.416644        0.479730        2000 20261109 5-day shared UTC calendar blocks eligible-window weighted

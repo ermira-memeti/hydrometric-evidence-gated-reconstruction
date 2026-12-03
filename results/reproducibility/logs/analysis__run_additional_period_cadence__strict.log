@@ -1,0 +1,46 @@
+Evaluated 8518750
+Evaluated 8724580
+Evaluated 9414290
+Evaluated USGS-01491000
+Evaluated USGS-01646500
+{
+  "analysis_status": "newly_acquired_additional_retrospective_period",
+  "cadence_mode": "strict",
+  "cadence_amendment_frozen_utc": "2026-12-03T12:39:40.593669+00:00",
+  "off_grid_records": 36066,
+  "approved_raw_observations": 230665,
+  "evaluated_utc": "2026-12-03T12:45:04.256709+00:00",
+  "freeze_utc": "2026-12-03T12:36:11.896762+00:00",
+  "acquisition_started_utc": "2026-12-03T12:36:20.685847+00:00",
+  "acquisition_finished_utc": "2026-12-03T12:37:21.582725+00:00",
+  "raw_records": 230915,
+  "usable_observations": 230665,
+  "qa_excluded_observations": 250,
+  "planned_windows": 4280,
+  "eligible_windows": 3447,
+  "excluded_windows": 833,
+  "invariance_checks": 140,
+  "freeze_manifest_sha256": "ec71230f4de69a0fafd27ea2f5ad5b8b34bd7795fe9a05834aa00f19e109b46e",
+  "acquisition_manifest_sha256": "2063ad0051580e8397ab54647e916774942c46bcb16103508aafb9c06f67340e",
+  "nmae_equal_station": {
+    "expanded_selector": 0.04451011853948344,
+    "harmonic": 0.27486865523068876,
+    "linear": 0.08590152154026898,
+    "localtrend": 0.04646591875488418,
+    "original_selector": 0.050724842425980944,
+    "pchip": 0.07214476844679557,
+    "persistence": 0.22161455006025715
+  },
+  "nmae_equal_gap": {
+    "expanded_selector": 0.05104265936178288,
+    "harmonic": 0.30350991554994317,
+    "linear": 0.10238202923200351,
+    "localtrend": 0.05366462222063482,
+    "original_selector": 0.0590717539159377,
+    "pchip": 0.08405967146000937,
+    "persistence": 0.25966258650411933
+  },
+  "expanded_relative_reduction_vs_pchip_pct": 38.30444050519309,
+  "external_preregistration": false,
+  "original_first_inspection_established": false
+}

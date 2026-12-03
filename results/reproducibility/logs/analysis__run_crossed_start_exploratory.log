@@ -1,0 +1,56 @@
+SUMMARY {
+  "harmonic": {
+    "windows": 2294,
+    "mean_normalized_mae": 0.2641003617877506,
+    "mean_max_absolute_error_in_original_units_NOT_COMPARABLE": null
+  },
+  "linear": {
+    "windows": 2294,
+    "mean_normalized_mae": 0.10283156080892848,
+    "mean_max_absolute_error_in_original_units_NOT_COMPARABLE": null
+  },
+  "pchip": {
+    "windows": 2294,
+    "mean_normalized_mae": 0.08613657981931522,
+    "mean_max_absolute_error_in_original_units_NOT_COMPARABLE": null
+  },
+  "persistence": {
+    "windows": 2294,
+    "mean_normalized_mae": 0.2459009879297062,
+    "mean_max_absolute_error_in_original_units_NOT_COMPARABLE": null
+  },
+  "adaptive": {
+    "windows": 2294,
+    "mean_normalized_mae": 0.06248397958081348,
+    "whole_gap_covered": 2152,
+    "coverage_percent": 93.80993897122929,
+    "accepted": 1021,
+    "accepted_percent": 44.5074106364429,
+    "accepted_over_tolerance": 39
+  },
+  "archive": {
+    "raw_source_files": 26,
+    "verified_raw_files": 26,
+    "verified_frozen_inputs": 8,
+    "raw_observations": 27242,
+    "usable_observations": 27241,
+    "eligible_windows": 2294,
+    "excluded_windows": 106,
+    "hidden_target_invariance_tests": 59,
+    "hidden_target_invariance_passed": 59
+  }
+}
+BY STATION
+       station  eligible  normalized_mae  covered  accepted
+      8518750       480        0.034416      440       270
+      8724580       478        0.063896      452       205
+      9414290       480        0.028755      469       243
+USGS-01491000       480        0.156112      442         0
+USGS-01646500       376        0.020052      349       303
+BY DURATION
+  gap_minutes  eligible  normalized_mae  covered  accepted
+          30       579        0.037142      548       458
+          60       578        0.042378      524       407
+         180       571        0.080540      528       112
+         360       566        0.090724      552        44
+EXCLUSIONS Counter({'USGS|USGS-01646500|8a83eb3a3cbc4087b0c201cf07c0c76d': 104, 'NOAA|8724580': 2})

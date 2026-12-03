@@ -1,0 +1,16 @@
+{
+  "status": "PASS",
+  "verification_date": "2026-12-03",
+  "public_mode": "released normalized structured facts; no original-document extraction",
+  "authorized_mode": "re-extraction and hash verification of original user-supplied source archives",
+  "verified_document_members": 9,
+  "verified_approved_positive_controls": 12,
+  "tasks": 35,
+  "gate_outputs": 140,
+  "stable_output_tuples_identical": true,
+  "stable_output_sha256": "b0d836c453eb22c78098eb48f71de7bb26c5779ccc6769959dd6ad5e8c853421",
+  "timing_fields_excluded": true,
+  "independent_source_adjudication": false,
+  "external_authentication_of_source_authorship": false,
+  "restricted_source_archives_in_public_release": false
+}

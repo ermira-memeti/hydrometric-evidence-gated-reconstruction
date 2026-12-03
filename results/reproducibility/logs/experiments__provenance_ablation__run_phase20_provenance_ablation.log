@@ -1,0 +1,39 @@
+{
+  "status": "PASSED",
+  "source_file_hashes_verified": 26,
+  "frozen_may2025_cases": 576,
+  "controlled_mutated_cases": 1728,
+  "constructed_cases_total": 2304,
+  "methods": {
+    "numeric_only": {
+      "correct": 576,
+      "total": 2304,
+      "false_acceptance_constructed": 1728,
+      "clean_case_acceptance": 576
+    },
+    "procedural": {
+      "correct": 2304,
+      "total": 2304,
+      "false_acceptance_constructed": 0,
+      "clean_case_acceptance": 576
+    },
+    "rdf_structural_only": {
+      "correct": 1152,
+      "total": 2304,
+      "false_acceptance_constructed": 1152,
+      "clean_case_acceptance": 576
+    },
+    "rdf_full_local": {
+      "correct": 2304,
+      "total": 2304,
+      "false_acceptance_constructed": 0,
+      "clean_case_acceptance": 576
+    }
+  },
+  "method_disagreements": 0,
+  "unexpected_clean_failures": [],
+  "shacl_engine": "Local SHACL Core subset only. Full third-party pySHACL NOT executed.",
+  "standards_conformance": false,
+  "interpretation": "Policy-conformance on intentionally corrupted metadata only; neither real sensor fault detection nor physical ground truth. RDF representation provides no demonstrated advantage over equivalent procedural checks.",
+  "sha256_source_cases": "a73d5c51e11fd23d88753a70568b9e0530823aeda2f81fe980d51b8c8851dad3"
+}

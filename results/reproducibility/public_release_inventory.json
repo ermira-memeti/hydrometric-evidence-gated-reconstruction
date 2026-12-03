@@ -1,0 +1,20 @@
+{
+  "status": "PASS",
+  "scope": "Final payload excluding this inventory and the root integrity manifest; both are included in the ZIP.",
+  "files_inspected_excluding_report_and_manifest": 452,
+  "total_bytes_excluding_report_and_manifest": 169928956,
+  "allowed_archive_paths": [
+    "analysis/P4_19_results_to_upload.zip"
+  ],
+  "restricted_original_station_archives_present": false,
+  "restricted_documentary_source_PDFs_present": false,
+  "generated_scientific_figure_PDFs": [
+    "results/revision/figures/F1_method_errors_protocol_aligned.pdf",
+    "results/revision/figures/F2_acceptance_by_duration_protocol_aligned.pdf",
+    "results/revision/figures/F3_station_acceptance_protocol_aligned.pdf"
+  ],
+  "compiled_python_files_present": false,
+  "largest_file": "results/historical_audit/phase19_all_masked_case_predictions.csv",
+  "largest_file_bytes": 19514874,
+  "files_above_100_MB": []
+}

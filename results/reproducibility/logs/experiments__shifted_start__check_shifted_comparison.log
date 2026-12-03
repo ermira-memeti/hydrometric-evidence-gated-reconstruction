@@ -1,0 +1,10 @@
+ primary_eligible  shifted_eligible  matched_cases  primary_full_mean_nmae  shifted_full_mean_nmae  original_matched_mean_nmae  shifted_matched_mean_nmae  paired_mean_shift_minus_original  original_full_coverage  shifted_full_coverage  original_matched_coverage  shifted_matched_coverage  original_full_accept_rate  shifted_full_accept_rate  original_matched_accept_rate  shifted_matched_accept_rate
+              576               566            566                0.062347                0.065515                    0.062517                   0.065515                          0.002998                0.939236               0.941696                   0.938163                  0.941696                   0.447917                  0.431095                       0.44523                     0.431095
+By station paired differences:
+                    n  delta_nmae
+station_original                 
+8518750           119   -0.000712
+8724580           118    0.002313
+9414290           119   -0.000424
+USGS-01491000     119    0.011425
+USGS-01646500      91    0.002192
