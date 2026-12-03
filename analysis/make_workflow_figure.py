@@ -1,3 +1,4 @@
+from pathlib import Path
 import matplotlib
 matplotlib.use('Agg')
 import matplotlib.pyplot as plt
@@ -26,5 +27,5 @@ ax.text(.27,1.48,'No hidden value enters prediction or gating',fontsize=7.7,styl
 box(2.98,.32,6.18,.61,'Auditable evidence record: IDs · source hashes · processing/revision times\n· selected method · uncertainty interval · accepted/abstained status',fill='#F3F5F6',edge='#BACAD4',fs=8.25)
 arrow((9.31,1.72),(8.23,1.02));arrow((11.00,1.72),(8.77,1.02))
 ax.text(11.57,.37,'Protocol v3',fontsize=8,color=GRAY,ha='right')
-fig.savefig('/mnt/data/P4_Manuscript_Revision_v3/figures/F0_framework_workflow.png',dpi=235,bbox_inches='tight',pad_inches=.06)
+fig.savefig(Path(__file__).resolve().parents[1]/'figures'/'F0_framework_workflow.png',dpi=235,bbox_inches='tight',pad_inches=.06)
 plt.close(fig)
