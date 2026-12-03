@@ -1,17 +1,21 @@
-# Data rights and public-release scope
+# Sources, attribution, and release scope
 
-## Included
+## Included materials
 
-- Public API-response observation and station metadata acquired from NOAA and USGS for May 2025, with source URLs and original SHA-256 digests preserved in `analysis/phase20_output/acquisition_manifest.json`.
-- Public historical calibration acquisition archive and frozen evaluation settings (Phase 18/19).
-- Researcher-produced code, case-level numeric error tables, synthesized masking scenarios, charts, exploratory analyses and documented policy summaries.
+This package includes author-owned experimental software, researcher-generated analyses and figures, public NOAA/USGS observation and metadata responses, recovered historical training inputs, the public historical calibration archive, and official NOAA prediction responses. Source URLs, acquisition metadata, and file digests retain the relation to the original data providers.
 
-## Excluded deliberately
+The Phase 22 release additionally includes structured researcher-interpreted documentary facts, source identifiers/member hashes, task definitions and policy decisions. Narrative evidence notes were removed from the original structured snapshots without changing validator inputs. The transformation is documented in `phase22/inputs/public_snapshot_manifest.json`.
 
-- The private/third-party original USGS documentary request ZIPs and archived documentary sources S01–S09 (some are internal-use system exports or third-party GNSS processing material).
-- User-supplied private correspondence, full unredacted documentary evidence snapshots, and unreviewed draft report/manuscript bundles.
-- Nested working ZIP archives, duplicate legacy analysis copies, caches, system logs, and obsolete internal packaging artifacts.
+## Original documentary sources excluded
 
-This selection is a conservative screening action **not a legal clearance opinion**. The authors must confirm the rights to distribute code, public API responses and derived evidence summaries before making the repository public. Upstream NOAA/USGS source statements and third-party rights should be checked directly.
+The source documents S01–S09, station request ZIPs, original correspondence and third-party GNSS report/workbook files are not part of the public package. Their presence in the private research archive does not establish permission for unrestricted distribution. Full independent verification of documentary extraction requires authorized access to those source materials.
 
-The Phase 22 documentary reproduction is **limited** without the original restricted materials. A reviewer seeking access should contact the authors through the eventual publication contact details, subject to lawful permissions.
+The code offers separate public structured-input and authorized-source extraction modes. The latter creates private working copies; its output directory must not be committed. `.gitignore` excludes these run directories and the known original-source locations. It is a publication aid, not a substitute for checking the files actually selected for upload.
+
+## License boundary
+
+The MIT license applies to author-owned software and its software documentation. It does not relicense original agency datasets or third-party materials. Preserve provider attribution and the source conditions associated with any reused material. No legal clearance or transfer of third-party rights is asserted here.
+
+## Scientific meaning
+
+Original observations, approved agency revisions, reconstructed estimates, structured documentary interpretations and synthetic policy cases are distinct evidence types. The package preserves those distinctions. Checksums establish file consistency; policy replay establishes computational reproducibility. Neither establishes independent physical reference truth or externally adjudicated sensor-fault accuracy.
