@@ -1,0 +1,60 @@
+{ 
+  "@context" : "http://environment.data.gov.uk/flood-monitoring/meta/context.jsonld" ,
+  "meta" : { 
+    "publisher" : "Environment Agency" ,
+    "licence" : "http://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/" ,
+    "documentation" : "http://environment.data.gov.uk/flood-monitoring/doc/reference" ,
+    "version" : "0.9" ,
+    "comment" : "Status: Beta service" ,
+    "hasFormat" : [ "http://environment.data.gov.uk/flood-monitoring/id/stations/1491TH/measures.csv", "http://environment.data.gov.uk/flood-monitoring/id/stations/1491TH/measures.rdf", "http://environment.data.gov.uk/flood-monitoring/id/stations/1491TH/measures.ttl", "http://environment.data.gov.uk/flood-monitoring/id/stations/1491TH/measures.html" ]
+  }
+   ,
+  "items" : [ { 
+    "@id" : "http://environment.data.gov.uk/flood-monitoring/id/measures/1491TH-level-stage-i-15_min-mASD" ,
+    "datumType" : "http://environment.data.gov.uk/flood-monitoring/def/core/datumASD" ,
+    "label" : "River Cherwell at Oxford (Kings Mill) - level-stage-i-15_min-mASD" ,
+    "latestReading" : { 
+      "@id" : "http://environment.data.gov.uk/flood-monitoring/data/readings/1491TH-level-stage-i-15_min-mASD/2026-11-05T21-15-00Z" ,
+      "date" : "2026-11-05" ,
+      "dateTime" : "2026-11-05T21:15:00Z" ,
+      "measure" : "http://environment.data.gov.uk/flood-monitoring/id/measures/1491TH-level-stage-i-15_min-mASD" ,
+      "value" : 1.69
+    }
+     ,
+    "notation" : "1491TH-level-stage-i-15_min-mASD" ,
+    "parameter" : "level" ,
+    "parameterName" : "Water Level" ,
+    "period" : 900 ,
+    "qualifier" : "Stage" ,
+    "station" : "http://environment.data.gov.uk/flood-monitoring/id/stations/1491TH" ,
+    "stationReference" : "1491TH" ,
+    "unit" : "http://qudt.org/1.1/vocab/unit#Meter" ,
+    "unitName" : "mASD" ,
+    "valueType" : "instantaneous"
+  }
+  , { 
+    "@id" : "http://environment.data.gov.uk/flood-monitoring/id/measures/1491TH-level-downstage-i-15_min-mASD" ,
+    "datumType" : "http://environment.data.gov.uk/flood-monitoring/def/core/datumASD" ,
+    "label" : "River Cherwell at Oxford (Kings Mill) - level-downstage-i-15_min-mASD" ,
+    "latestReading" : { 
+      "@id" : "http://environment.data.gov.uk/flood-monitoring/data/readings/1491TH-level-downstage-i-15_min-mASD/2026-11-05T21-15-00Z" ,
+      "date" : "2026-11-05" ,
+      "dateTime" : "2026-11-05T21:15:00Z" ,
+      "measure" : "http://environment.data.gov.uk/flood-monitoring/id/measures/1491TH-level-downstage-i-15_min-mASD" ,
+      "value" : 0.732
+    }
+     ,
+    "notation" : "1491TH-level-downstage-i-15_min-mASD" ,
+    "parameter" : "level" ,
+    "parameterName" : "Water Level" ,
+    "period" : 900 ,
+    "qualifier" : "Downstream Stage" ,
+    "station" : "http://environment.data.gov.uk/flood-monitoring/id/stations/1491TH" ,
+    "stationReference" : "1491TH" ,
+    "unit" : "http://qudt.org/1.1/vocab/unit#Meter" ,
+    "unitName" : "mASD" ,
+    "valueType" : "instantaneous"
+  }
+   ]
+}
+

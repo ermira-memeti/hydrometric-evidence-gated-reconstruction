@@ -1,0 +1,71 @@
+{ 
+  "@context" : "http://environment.data.gov.uk/flood-monitoring/meta/context.jsonld" ,
+  "meta" : { 
+    "publisher" : "Environment Agency" ,
+    "licence" : "http://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/" ,
+    "documentation" : "http://environment.data.gov.uk/flood-monitoring/doc/reference" ,
+    "version" : "0.9" ,
+    "comment" : "Status: Beta service" ,
+    "hasFormat" : [ "http://environment.data.gov.uk/flood-monitoring/id/stations/E42196.rdf", "http://environment.data.gov.uk/flood-monitoring/id/stations/E42196.ttl", "http://environment.data.gov.uk/flood-monitoring/id/stations/E42196.html" ]
+  }
+   ,
+  "items" : { 
+    "@id" : "http://environment.data.gov.uk/flood-monitoring/id/stations/E42196" ,
+    "RLOIid" : "6292" ,
+    "catchmentName" : "England - East Coast" ,
+    "dateOpened" : "1992-03-01" ,
+    "eaAreaName" : "Anglian - Essex Norfolk and Suffolk" ,
+    "eaRegionName" : "Anglian" ,
+    "easting" : 650235 ,
+    "gridReference" : "TM5024174974" ,
+    "label" : "Southwold" ,
+    "lat" : 52.315823 ,
+    "long" : 1.670054 ,
+    "measures" : { 
+      "@id" : "http://environment.data.gov.uk/flood-monitoring/id/measures/E42196-level-tidal_level-i-15_min-mAOD" ,
+      "datumType" : "http://environment.data.gov.uk/flood-monitoring/def/core/datumAOD" ,
+      "label" : "SOUTHWOLD TS GSM - level-tidal_level-i-15_min-mAOD" ,
+      "latestReading" : { 
+        "@id" : "http://environment.data.gov.uk/flood-monitoring/data/readings/E42196-level-tidal_level-i-15_min-mAOD/2026-11-05T21-15-00Z" ,
+        "date" : "2026-11-05" ,
+        "dateTime" : "2026-11-05T21:15:00Z" ,
+        "measure" : "http://environment.data.gov.uk/flood-monitoring/id/measures/E42196-level-tidal_level-i-15_min-mAOD" ,
+        "value" : 0.773
+      }
+       ,
+      "notation" : "E42196-level-tidal_level-i-15_min-mAOD" ,
+      "parameter" : "level" ,
+      "parameterName" : "Water Level" ,
+      "period" : 900 ,
+      "qualifier" : "Tidal Level" ,
+      "station" : "http://environment.data.gov.uk/flood-monitoring/id/stations/E42196" ,
+      "stationReference" : "E42196" ,
+      "type" : [ "http://environment.data.gov.uk/flood-monitoring/def/core/Measure", "http://environment.data.gov.uk/flood-monitoring/def/core/WaterLevel" ] ,
+      "unit" : "http://qudt.org/1.1/vocab/unit#Meter" ,
+      "unitName" : "mAOD" ,
+      "valueType" : "instantaneous"
+    }
+     ,
+    "northing" : 274979 ,
+    "notation" : "E42196" ,
+    "riverName" : "Tide" ,
+    "stageScale" : { 
+      "@id" : "http://environment.data.gov.uk/flood-monitoring/id/stations/E42196/stageScale" ,
+      "datum" : 2.815 ,
+      "maxOnRecord" : { 
+        "@id" : "http://environment.data.gov.uk/flood-monitoring/id/stations/E42196/stageScale/maxOnRecord" ,
+        "dateTime" : "2013-12-05T22:45:00" ,
+        "value" : 2.805
+      }
+       ,
+      "scaleMax" : 3
+    }
+     ,
+    "stationReference" : "E42196" ,
+    "status" : "http://environment.data.gov.uk/flood-monitoring/def/core/statusActive" ,
+    "town" : "Southwold" ,
+    "type" : [ "http://environment.data.gov.uk/flood-monitoring/def/core/Coastal", "http://environment.data.gov.uk/flood-monitoring/def/core/Station" ] ,
+    "wiskiID" : "T350201"
+  }
+}
+

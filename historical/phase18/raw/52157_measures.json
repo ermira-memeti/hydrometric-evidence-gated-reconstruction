@@ -1,0 +1,51 @@
+{ 
+  "@context" : "http://environment.data.gov.uk/flood-monitoring/meta/context.jsonld" ,
+  "meta" : { 
+    "publisher" : "Environment Agency" ,
+    "licence" : "http://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/" ,
+    "documentation" : "http://environment.data.gov.uk/flood-monitoring/doc/reference" ,
+    "version" : "0.9" ,
+    "comment" : "Status: Beta service" ,
+    "hasFormat" : [ "http://environment.data.gov.uk/flood-monitoring/id/stations/52157/measures.csv", "http://environment.data.gov.uk/flood-monitoring/id/stations/52157/measures.rdf", "http://environment.data.gov.uk/flood-monitoring/id/stations/52157/measures.ttl", "http://environment.data.gov.uk/flood-monitoring/id/stations/52157/measures.html" ]
+  }
+   ,
+  "items" : [ { 
+    "@id" : "http://environment.data.gov.uk/flood-monitoring/id/measures/52157-level-stage-i-15_min-m" ,
+    "label" : "BEERWALL - level-stage-i-15_min-m" ,
+    "notation" : "52157-level-stage-i-15_min-m" ,
+    "parameter" : "level" ,
+    "parameterName" : "Water Level" ,
+    "period" : 900 ,
+    "qualifier" : "Stage" ,
+    "station" : "http://environment.data.gov.uk/flood-monitoring/id/stations/52157" ,
+    "stationReference" : "52157" ,
+    "unit" : "http://qudt.org/1.1/vocab/unit#Meter" ,
+    "unitName" : "m" ,
+    "valueType" : "instantaneous"
+  }
+  , { 
+    "@id" : "http://environment.data.gov.uk/flood-monitoring/id/measures/52157-level-stage-i-15_min-mAOD" ,
+    "datumType" : "http://environment.data.gov.uk/flood-monitoring/def/core/datumAOD" ,
+    "label" : "BEERWALL - level-stage-i-15_min-mAOD" ,
+    "latestReading" : { 
+      "@id" : "http://environment.data.gov.uk/flood-monitoring/data/readings/52157-level-stage-i-15_min-mAOD/2026-11-05T21-15-00Z" ,
+      "date" : "2026-11-05" ,
+      "dateTime" : "2026-11-05T21:15:00Z" ,
+      "measure" : "http://environment.data.gov.uk/flood-monitoring/id/measures/52157-level-stage-i-15_min-mAOD" ,
+      "value" : 3.868
+    }
+     ,
+    "notation" : "52157-level-stage-i-15_min-mAOD" ,
+    "parameter" : "level" ,
+    "parameterName" : "Water Level" ,
+    "period" : 900 ,
+    "qualifier" : "Stage" ,
+    "station" : "http://environment.data.gov.uk/flood-monitoring/id/stations/52157" ,
+    "stationReference" : "52157" ,
+    "unit" : "http://qudt.org/1.1/vocab/unit#Meter" ,
+    "unitName" : "mAOD" ,
+    "valueType" : "instantaneous"
+  }
+   ]
+}
+

@@ -1,0 +1,52 @@
+{
+  "dataset": "USGS OGC continuous gage height 00065",
+  "type": "REAL_USGS_API_RESPONSES",
+  "source_api": "https://api.waterdata.usgs.gov/ogcapi/v1/collections/continuous/items",
+  "start": "2024-08-16",
+  "end": "2024-08-30",
+  "created_utc": "2026-11-04T20:59:28+00:00",
+  "sites": [
+    "USGS-01646500"
+  ],
+  "entries": [
+    {
+      "kind": "continuous",
+      "filename": "01646500_continuous_page001.json",
+      "url": "https://api.waterdata.usgs.gov/ogcapi/v1/collections/continuous/items?f=json&monitoring_location_id=USGS-01646500&parameter_code=00065&datetime=2024-08-16T00%3A00%3A00Z%2F2024-08-30T23%3A59%3A59Z&limit=1000",
+      "sha256": "716facee0dbbd282cd7ed6968071e50f1313ee793ad3817fbaf6595792742806",
+      "retrieved_utc": "2026-11-04T20:59:32+00:00",
+      "feature_count": 893,
+      "page": 1,
+      "bytes": 639291
+    },
+    {
+      "kind": "station",
+      "filename": "01646500_station_page001.json",
+      "url": "https://api.waterdata.usgs.gov/ogcapi/v1/collections/monitoring-locations/items/USGS-01646500?f=json",
+      "sha256": "c4e3cf0a284980be8dd6404c596fd8b98e328f7827c49dad63975d0d1513509b",
+      "retrieved_utc": "2026-11-04T20:59:33+00:00",
+      "feature_count": 1,
+      "page": 1,
+      "bytes": 4417
+    },
+    {
+      "kind": "timeseries",
+      "filename": "01646500_timeseries_page001.json",
+      "url": "https://api.waterdata.usgs.gov/ogcapi/v1/collections/time-series-metadata/items?f=json&monitoring_location_id=USGS-01646500&parameter_code=00065&limit=500",
+      "sha256": "36d20b1871c95895fb1154e850aab72d9880234f7e306580c46218f6161e0dec",
+      "retrieved_utc": "2026-11-04T20:59:35+00:00",
+      "feature_count": 2,
+      "page": 1,
+      "bytes": 6859
+    }
+  ],
+  "site_counts": {
+    "USGS-01646500": {
+      "continuous": 893,
+      "monitoring_location": 1,
+      "time_series_metadata": 2
+    }
+  },
+  "acquisition_complete": true,
+  "method_note": "Continuous values 00065 are in station gage-height reference, not necessarily NAVD88; do not conflate site altitude datum with the time-series zero."
+}

@@ -1,0 +1,101 @@
+{ 
+  "@context" : "http://environment.data.gov.uk/flood-monitoring/meta/context.jsonld" ,
+  "meta" : { 
+    "publisher" : "Environment Agency" ,
+    "licence" : "http://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/" ,
+    "documentation" : "http://environment.data.gov.uk/flood-monitoring/doc/reference" ,
+    "version" : "0.9" ,
+    "comment" : "Status: Beta service" ,
+    "hasFormat" : [ "http://environment.data.gov.uk/flood-monitoring/id/stations/52157.rdf", "http://environment.data.gov.uk/flood-monitoring/id/stations/52157.ttl", "http://environment.data.gov.uk/flood-monitoring/id/stations/52157.html" ]
+  }
+   ,
+  "items" : { 
+    "@id" : "http://environment.data.gov.uk/flood-monitoring/id/stations/52157" ,
+    "RLOIid" : "3399" ,
+    "catchmentName" : "Parrett, Brue and West Somerset Streams" ,
+    "dateOpened" : "1995-01-03" ,
+    "eaAreaName" : "South West - Wessex" ,
+    "eaRegionName" : "South West" ,
+    "easting" : 339193 ,
+    "gridReference" : "ST3919431522" ,
+    "label" : "Beerwall Upstream" ,
+    "lat" : 51.079805 ,
+    "long" : -2.869413 ,
+    "measures" : [ { 
+      "@id" : "http://environment.data.gov.uk/flood-monitoring/id/measures/52157-level-stage-i-15_min-m" ,
+      "label" : "BEERWALL - level-stage-i-15_min-m" ,
+      "latestReading" : "http://environment.data.gov.uk/flood-monitoring/data/readings/52157-level-stage-i-15_min-m/2026-06-16T08-30-00Z" ,
+      "notation" : "52157-level-stage-i-15_min-m" ,
+      "parameter" : "level" ,
+      "parameterName" : "Water Level" ,
+      "period" : 900 ,
+      "qualifier" : "Stage" ,
+      "station" : "http://environment.data.gov.uk/flood-monitoring/id/stations/52157" ,
+      "stationReference" : "52157" ,
+      "type" : [ "http://environment.data.gov.uk/flood-monitoring/def/core/Measure", "http://environment.data.gov.uk/flood-monitoring/def/core/WaterLevel" ] ,
+      "unit" : "http://qudt.org/1.1/vocab/unit#Meter" ,
+      "unitName" : "m" ,
+      "valueType" : "instantaneous"
+    }
+    , { 
+      "@id" : "http://environment.data.gov.uk/flood-monitoring/id/measures/52157-level-stage-i-15_min-mAOD" ,
+      "datumType" : "http://environment.data.gov.uk/flood-monitoring/def/core/datumAOD" ,
+      "label" : "BEERWALL - level-stage-i-15_min-mAOD" ,
+      "latestReading" : { 
+        "@id" : "http://environment.data.gov.uk/flood-monitoring/data/readings/52157-level-stage-i-15_min-mAOD/2026-11-05T21-00-00Z" ,
+        "date" : "2026-11-05" ,
+        "dateTime" : "2026-11-05T21:00:00Z" ,
+        "measure" : "http://environment.data.gov.uk/flood-monitoring/id/measures/52157-level-stage-i-15_min-mAOD" ,
+        "value" : 3.866
+      }
+       ,
+      "notation" : "52157-level-stage-i-15_min-mAOD" ,
+      "parameter" : "level" ,
+      "parameterName" : "Water Level" ,
+      "period" : 900 ,
+      "qualifier" : "Stage" ,
+      "station" : "http://environment.data.gov.uk/flood-monitoring/id/stations/52157" ,
+      "stationReference" : "52157" ,
+      "type" : [ "http://environment.data.gov.uk/flood-monitoring/def/core/Measure", "http://environment.data.gov.uk/flood-monitoring/def/core/WaterLevel" ] ,
+      "unit" : "http://qudt.org/1.1/vocab/unit#Meter" ,
+      "unitName" : "mAOD" ,
+      "valueType" : "instantaneous"
+    }
+     ] ,
+    "northing" : 131525 ,
+    "notation" : "52157" ,
+    "riverName" : "River Sowy" ,
+    "stageScale" : { 
+      "@id" : "http://environment.data.gov.uk/flood-monitoring/id/stations/52157/stageScale" ,
+      "datum" : 0 ,
+      "highestRecent" : { 
+        "@id" : "http://environment.data.gov.uk/flood-monitoring/id/stations/52157/stageScale/highestRecent" ,
+        "dateTime" : "2015-01-16T06:00:00" ,
+        "value" : 4.658
+      }
+       ,
+      "maxOnRecord" : { 
+        "@id" : "http://environment.data.gov.uk/flood-monitoring/id/stations/52157/stageScale/maxOnRecord" ,
+        "dateTime" : "2014-01-07T07:00:00" ,
+        "value" : 5.065
+      }
+       ,
+      "minOnRecord" : { 
+        "@id" : "http://environment.data.gov.uk/flood-monitoring/id/stations/52157/stageScale/minOnRecord" ,
+        "dateTime" : "2005-02-16T11:45:00" ,
+        "value" : 2.3
+      }
+       ,
+      "scaleMax" : 6 ,
+      "typicalRangeHigh" : 4.155 ,
+      "typicalRangeLow" : 2.329
+    }
+     ,
+    "stationReference" : "52157" ,
+    "status" : "http://environment.data.gov.uk/flood-monitoring/def/core/statusActive" ,
+    "town" : "Othery" ,
+    "type" : [ "http://environment.data.gov.uk/flood-monitoring/def/core/SingleLevel", "http://environment.data.gov.uk/flood-monitoring/def/core/Station" ] ,
+    "wiskiID" : "520630"
+  }
+}
+

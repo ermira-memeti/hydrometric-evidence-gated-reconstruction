@@ -1,0 +1,186 @@
+{
+  "recovered_utc_date": "2026-12-03",
+  "note": "Canonical inputs and NOAA/USGS raw files recovered from author-supplied archival package. EA raw files recovered from nested source_archive/Paper4_EA_ThirdProvider_Results_To_Upload.zip/raw_ea/. Original frozen inputs remain unchanged. This is recovery evidence, not external timestamp proof.",
+  "files": [
+    {
+      "path": "data/ea_2026_canonical.csv",
+      "sha256": "17a343609c58fe5f3f3f2ea7cc91bec33cf8eea5c4d71342174c2f0bcfc9dd65",
+      "bytes": 1132018,
+      "recovered_from": "Paper4(2).zip :: Paper4/Paper4_PlanB_v13/data/ea_2026_canonical.csv"
+    },
+    {
+      "path": "data/noaa_usgs_2024_canonical.csv",
+      "sha256": "2962e9822d35b8749863d3a626a6cbf7d674e26d95d09f50fecebd2574c0635a",
+      "bytes": 3521904,
+      "recovered_from": "Paper4(2).zip :: Paper4/Paper4_PlanB_v13/data/noaa_usgs_2024_canonical.csv"
+    },
+    {
+      "path": "data/phase16_frozen_108.csv",
+      "sha256": "9ff651d8724a9a524149ba8aafddc27e7bac83c815600cdc0b288fc11632078b",
+      "bytes": 49189,
+      "recovered_from": "Paper4(2).zip :: Paper4/Paper4_PlanB_v13/data/phase16_frozen_108.csv"
+    },
+    {
+      "path": "data/phase17_source_integrity.csv",
+      "sha256": "70ad5eed6ddb6608f9dd8cffbb0a9dfa5db1f809e7d2c6fde28791624675e9c1",
+      "bytes": 3721,
+      "recovered_from": "Paper4(2).zip :: Paper4/Paper4_PlanB_v13/data/phase17_source_integrity.csv"
+    },
+    {
+      "path": "protocol.json",
+      "sha256": "c064348ba4217bbb4ce1ee001606db083cde4d185b25436dc6d1efd70ac2d493",
+      "bytes": 1433,
+      "recovered_from": "frozen_inputs/phase18_protocol.json"
+    },
+    {
+      "path": "raw/1491TH_measures.json",
+      "sha256": "6ef8dacd8d64d123021169594839a0b4b6163fc3014cb401d4612754c1e3c0d6",
+      "bytes": 2965,
+      "recovered_from": "Paper4(2).zip :: Paper4/Paper4_PlanB_v13/source_archive/Paper4_EA_ThirdProvider_Results_To_Upload.zip :: raw_ea/1491TH_measures.json"
+    },
+    {
+      "path": "raw/1491TH_readings.json",
+      "sha256": "c2a9b46cf696397cb4c7d50cfe5ec6a3ff0db1966e87b8bbce7ecf23bc023443",
+      "bytes": 248242,
+      "recovered_from": "Paper4(2).zip :: Paper4/Paper4_PlanB_v13/source_archive/Paper4_EA_ThirdProvider_Results_To_Upload.zip :: raw_ea/1491TH_readings.json"
+    },
+    {
+      "path": "raw/1491TH_station.json",
+      "sha256": "9b06ffd115499363811dfb78ed3ee899d442cf067cd705b5ff6c55c1871423b3",
+      "bytes": 5920,
+      "recovered_from": "Paper4(2).zip :: Paper4/Paper4_PlanB_v13/source_archive/Paper4_EA_ThirdProvider_Results_To_Upload.zip :: raw_ea/1491TH_station.json"
+    },
+    {
+      "path": "raw/52157_measures.json",
+      "sha256": "ebb2f1e1f0df1c4ed63df4bf587876ea4670b5c8aded952c46e9ee4886362867",
+      "bytes": 2380,
+      "recovered_from": "Paper4(2).zip :: Paper4/Paper4_PlanB_v13/source_archive/Paper4_EA_ThirdProvider_Results_To_Upload.zip :: raw_ea/52157_measures.json"
+    },
+    {
+      "path": "raw/52157_readings.json",
+      "sha256": "18bf8f053e72e02405db5720877ece6b0a013276c42e80ed74fe4867b178b7ed",
+      "bytes": 122021,
+      "recovered_from": "Paper4(2).zip :: Paper4/Paper4_PlanB_v13/source_archive/Paper4_EA_ThirdProvider_Results_To_Upload.zip :: raw_ea/52157_readings.json"
+    },
+    {
+      "path": "raw/52157_station.json",
+      "sha256": "62b280c1ece07082ce81aaa57616fa0e4fffc0f07223a8cce23ec80162d58a5b",
+      "bytes": 4582,
+      "recovered_from": "Paper4(2).zip :: Paper4/Paper4_PlanB_v13/source_archive/Paper4_EA_ThirdProvider_Results_To_Upload.zip :: raw_ea/52157_station.json"
+    },
+    {
+      "path": "raw/E42196_measures.json",
+      "sha256": "87772831e02896515326ef0e39f97f13e6f8fe5044162a7d480eccff556b4ec3",
+      "bytes": 1869,
+      "recovered_from": "Paper4(2).zip :: Paper4/Paper4_PlanB_v13/source_archive/Paper4_EA_ThirdProvider_Results_To_Upload.zip :: raw_ea/E42196_measures.json"
+    },
+    {
+      "path": "raw/E42196_readings.json",
+      "sha256": "be0159252ec21ae1d970d01e586747f88f57da59eb9cfc97b03de09ef2b8d3f3",
+      "bytes": 127496,
+      "recovered_from": "Paper4(2).zip :: Paper4/Paper4_PlanB_v13/source_archive/Paper4_EA_ThirdProvider_Results_To_Upload.zip :: raw_ea/E42196_readings.json"
+    },
+    {
+      "path": "raw/E42196_station.json",
+      "sha256": "38318487d2a83fc881e0f17f14f84267bb77d6bc8a6bc870f530d09051e9707f",
+      "bytes": 3216,
+      "recovered_from": "Paper4(2).zip :: Paper4/Paper4_PlanB_v13/source_archive/Paper4_EA_ThirdProvider_Results_To_Upload.zip :: raw_ea/E42196_station.json"
+    },
+    {
+      "path": "raw/acquisition_manifest.json",
+      "sha256": "cd7608f44350b00fd3f9c743054f414dd4c2b47caab1450bbd1f76b789ebb51d",
+      "bytes": 4876,
+      "recovered_from": "Paper4(2).zip :: Paper4/Paper4_PlanB_v13/source_archive/Paper4_EA_ThirdProvider_Results_To_Upload.zip :: raw_ea/acquisition_manifest.json"
+    },
+    {
+      "path": "raw/noaa/8518750_20240901_20240907_observations.json",
+      "sha256": "f3d9000f410c9f8d449b960ec47f562b5ed42df9fde20b8c9de7b4767f7467f1",
+      "bytes": 126365,
+      "recovered_from": "Paper4(2).zip :: Paper4/Paper4_PlanB_v13/raw/noaa/8518750_20240901_20240907_observations.json"
+    },
+    {
+      "path": "raw/noaa/8518750_datums.json",
+      "sha256": "84b501c7158d8249e07d414276e597bddcfe7ab25510053ee9c757b5f85b4346",
+      "bytes": 2203,
+      "recovered_from": "Paper4(2).zip :: Paper4/Paper4_PlanB_v13/raw/noaa/8518750_datums.json"
+    },
+    {
+      "path": "raw/noaa/8724580_20240901_20240907_observations.json",
+      "sha256": "eb95a2bfbed9ea29dcd85928d5312e1b033ffe3aff385c45376d3c859d201ff0",
+      "bytes": 125952,
+      "recovered_from": "Paper4(2).zip :: Paper4/Paper4_PlanB_v13/raw/noaa/8724580_20240901_20240907_observations.json"
+    },
+    {
+      "path": "raw/noaa/8724580_datums.json",
+      "sha256": "4d9dc121bf22c5c14a1e932800c9e6009db01431e7884004625eb40f7aa78f03",
+      "bytes": 2198,
+      "recovered_from": "Paper4(2).zip :: Paper4/Paper4_PlanB_v13/raw/noaa/8724580_datums.json"
+    },
+    {
+      "path": "raw/noaa/9414290_20240901_20240907_observations.json",
+      "sha256": "1c30e7bcee90dc9031db5d8267785072bb41db7d894d6ca271b0aadf16d7efb6",
+      "bytes": 126494,
+      "recovered_from": "Paper4(2).zip :: Paper4/Paper4_PlanB_v13/raw/noaa/9414290_20240901_20240907_observations.json"
+    },
+    {
+      "path": "raw/noaa/9414290_datums.json",
+      "sha256": "1064f5424d6ad9addca3387b105d3d20667ac5a83ebd3a990d82b947baa2ff8c",
+      "bytes": 2202,
+      "recovered_from": "Paper4(2).zip :: Paper4/Paper4_PlanB_v13/raw/noaa/9414290_datums.json"
+    },
+    {
+      "path": "raw/noaa/acquisition_20240901_20240907.json",
+      "sha256": "f6d509a35c3f9b4fcba6d5ba54b1b7d812110216ab975ca2e8eb5751876ba975",
+      "bytes": 4336,
+      "recovered_from": "Paper4(2).zip :: Paper4/Paper4_PlanB_v13/raw/noaa/acquisition_20240901_20240907.json"
+    },
+    {
+      "path": "raw/usgs_aug/01646500_continuous_page001.json",
+      "sha256": "716facee0dbbd282cd7ed6968071e50f1313ee793ad3817fbaf6595792742806",
+      "bytes": 639291,
+      "recovered_from": "Paper4(2).zip :: Paper4/Paper4_PlanB_v13/raw/usgs_aug/01646500_continuous_page001.json"
+    },
+    {
+      "path": "raw/usgs_aug/01646500_timeseries_page001.json",
+      "sha256": "36d20b1871c95895fb1154e850aab72d9880234f7e306580c46218f6161e0dec",
+      "bytes": 6859,
+      "recovered_from": "Paper4(2).zip :: Paper4/Paper4_PlanB_v13/raw/usgs_aug/01646500_timeseries_page001.json"
+    },
+    {
+      "path": "raw/usgs_aug/usgs_acquisition_manifest.json",
+      "sha256": "4b7490e85d311fc9ee87647f2b7dc52da1a5f1b12c1acefe3de47076644d5987",
+      "bytes": 2118,
+      "recovered_from": "Paper4(2).zip :: Paper4/Paper4_PlanB_v13/raw/usgs_aug/usgs_acquisition_manifest.json"
+    },
+    {
+      "path": "raw/usgs_sept/01491000_continuous_page001.json",
+      "sha256": "92bf4c385d81ef3e4fa131f14c95dcc831ab0483988e02d1fd2d81dc626ee810",
+      "bytes": 479481,
+      "recovered_from": "Paper4(2).zip :: Paper4/Paper4_PlanB_v13/raw/usgs_sept/01491000_continuous_page001.json"
+    },
+    {
+      "path": "raw/usgs_sept/01491000_timeseries_page001.json",
+      "sha256": "367430be76972afc47942e77faf4991a1a4ac3db0393cca4fa1cae53ad1093bb",
+      "bytes": 5821,
+      "recovered_from": "Paper4(2).zip :: Paper4/Paper4_PlanB_v13/raw/usgs_sept/01491000_timeseries_page001.json"
+    },
+    {
+      "path": "raw/usgs_sept/01646500_continuous_page001.json",
+      "sha256": "57557e8b8678dd3400e78ae24a924890e2e06de58f8742ffda720d514aee98f0",
+      "bytes": 481497,
+      "recovered_from": "Paper4(2).zip :: Paper4/Paper4_PlanB_v13/raw/usgs_sept/01646500_continuous_page001.json"
+    },
+    {
+      "path": "raw/usgs_sept/01646500_timeseries_page001.json",
+      "sha256": "e91fd59486d780b5310fb0935c8c7b5510d793c6be7b556472e4a1d9cbc65107",
+      "bytes": 6859,
+      "recovered_from": "Paper4(2).zip :: Paper4/Paper4_PlanB_v13/raw/usgs_sept/01646500_timeseries_page001.json"
+    },
+    {
+      "path": "raw/usgs_sept/usgs_acquisition_manifest.json",
+      "sha256": "ebd67a8638fc6c57e7616303e2c866885a9b76bc157686eff81ac263152ac4bd",
+      "bytes": 3685,
+      "recovered_from": "Paper4(2).zip :: Paper4/Paper4_PlanB_v13/raw/usgs_sept/usgs_acquisition_manifest.json"
+    }
+  ]
+}

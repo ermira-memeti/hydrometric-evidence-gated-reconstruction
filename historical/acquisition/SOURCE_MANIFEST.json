@@ -1,0 +1,16 @@
+{
+  "source_archive": "Paper4(2).zip",
+  "files": [
+    {
+      "file": "download_phase19.py",
+      "source_archive_member": "Paper4/P4_19_get_data/download_phase19.py",
+      "sha256": "eff3f9df3e95b1912f1ebff3151b8c9fdac2509a4e8bc9529836f7017b867c49"
+    },
+    {
+      "file": "download_phase20.py",
+      "source_archive_member": "Paper4/Paper4_PlanB_v13/download_phase20.py",
+      "sha256": "2fb8c6695cc5b7fd9885de6a9dbea67cb9129123d3867210fb6149313efc5078"
+    }
+  ],
+  "purpose": "Archived acquisition code; not executed for the original-data numerical replay"
+}

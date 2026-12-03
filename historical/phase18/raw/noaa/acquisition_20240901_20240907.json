@@ -1,0 +1,80 @@
+{
+  "started_at_utc": "2026-11-04T20:15:08Z",
+  "start": "2024-09-01",
+  "end": "2024-09-07",
+  "notes": "Do not interpret sample_sd_m as full measurement uncertainty.",
+  "stations": {
+    "8518750": {
+      "station_name": "The Battery, New York, NY",
+      "data_url": "https://api.tidesandcurrents.noaa.gov/api/prod/datagetter?begin_date=20240901&end_date=20240907&station=8518750&product=water_level&datum=MSL&units=metric&time_zone=gmt&format=json&application=PhDMeasurementPilot",
+      "status": "ok",
+      "observation_count": 1680,
+      "raw_sha256": "f3d9000f410c9f8d449b960ec47f562b5ed42df9fde20b8c9de7b4767f7467f1",
+      "raw_path": "data\\raw\\8518750_20240901_20240907_observations.json",
+      "station_metadata": {
+        "status": "ok",
+        "source_url": "https://api.tidesandcurrents.noaa.gov/mdapi/prod/webapi/stations/8518750.json",
+        "raw_sha256": "c41566cb497253ced5c6b4e384a3091d97f02c5815b9700f275dd9017547399b"
+      },
+      "datums_metadata": {
+        "status": "ok",
+        "source_url": "https://api.tidesandcurrents.noaa.gov/mdapi/prod/webapi/stations/8518750/datums.json",
+        "raw_sha256": "84b501c7158d8249e07d414276e597bddcfe7ab25510053ee9c757b5f85b4346"
+      },
+      "floodlevels_metadata": {
+        "status": "ok",
+        "source_url": "https://api.tidesandcurrents.noaa.gov/mdapi/prod/webapi/stations/8518750/floodlevels.json",
+        "raw_sha256": "bbe379783358e93b2b35a33eb23f9e9b7c50e315984e540e0e52bd5d0d8c141e"
+      }
+    },
+    "8724580": {
+      "station_name": "Key West, Florida",
+      "data_url": "https://api.tidesandcurrents.noaa.gov/api/prod/datagetter?begin_date=20240901&end_date=20240907&station=8724580&product=water_level&datum=MSL&units=metric&time_zone=gmt&format=json&application=PhDMeasurementPilot",
+      "status": "ok",
+      "observation_count": 1680,
+      "raw_sha256": "eb95a2bfbed9ea29dcd85928d5312e1b033ffe3aff385c45376d3c859d201ff0",
+      "raw_path": "data\\raw\\8724580_20240901_20240907_observations.json",
+      "station_metadata": {
+        "status": "ok",
+        "source_url": "https://api.tidesandcurrents.noaa.gov/mdapi/prod/webapi/stations/8724580.json",
+        "raw_sha256": "dcad521384c419646588ab5ce9d116cf70062251c5607906ea6b473764f60488"
+      },
+      "datums_metadata": {
+        "status": "ok",
+        "source_url": "https://api.tidesandcurrents.noaa.gov/mdapi/prod/webapi/stations/8724580/datums.json",
+        "raw_sha256": "4d9dc121bf22c5c14a1e932800c9e6009db01431e7884004625eb40f7aa78f03"
+      },
+      "floodlevels_metadata": {
+        "status": "ok",
+        "source_url": "https://api.tidesandcurrents.noaa.gov/mdapi/prod/webapi/stations/8724580/floodlevels.json",
+        "raw_sha256": "928723a796070d3e1bf28beb5176175b3d8438040a006552ffa0128c370ec377"
+      }
+    },
+    "9414290": {
+      "station_name": "San Francisco, California",
+      "data_url": "https://api.tidesandcurrents.noaa.gov/api/prod/datagetter?begin_date=20240901&end_date=20240907&station=9414290&product=water_level&datum=MSL&units=metric&time_zone=gmt&format=json&application=PhDMeasurementPilot",
+      "status": "ok",
+      "observation_count": 1680,
+      "raw_sha256": "1c30e7bcee90dc9031db5d8267785072bb41db7d894d6ca271b0aadf16d7efb6",
+      "raw_path": "data\\raw\\9414290_20240901_20240907_observations.json",
+      "station_metadata": {
+        "status": "ok",
+        "source_url": "https://api.tidesandcurrents.noaa.gov/mdapi/prod/webapi/stations/9414290.json",
+        "raw_sha256": "23d1c617cdb91ed6b8f8082406cf1bb0d5e64d32f717bc6efcbf02d9d67c16a4"
+      },
+      "datums_metadata": {
+        "status": "ok",
+        "source_url": "https://api.tidesandcurrents.noaa.gov/mdapi/prod/webapi/stations/9414290/datums.json",
+        "raw_sha256": "1064f5424d6ad9addca3387b105d3d20667ac5a83ebd3a990d82b947baa2ff8c"
+      },
+      "floodlevels_metadata": {
+        "status": "ok",
+        "source_url": "https://api.tidesandcurrents.noaa.gov/mdapi/prod/webapi/stations/9414290/floodlevels.json",
+        "raw_sha256": "65e19a354ea35b08b7019eabcf43946bd4cad1f07c5d53eeb27a435b90848d03"
+      }
+    }
+  },
+  "completed_at_utc": "2026-11-04T20:15:34Z",
+  "total_records": 5040,
+  "normalized_csv": "data\\processed\\noaa_water_levels_20240901_20240907.csv"
+}

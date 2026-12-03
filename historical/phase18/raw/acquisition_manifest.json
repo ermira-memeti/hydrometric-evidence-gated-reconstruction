@@ -1,0 +1,110 @@
+{
+  "mode": "LIVE_THIRD_PROVIDER",
+  "provider": "Environment Agency England",
+  "api_documentation": "https://environment.data.gov.uk/flood-monitoring/doc/reference",
+  "licence": "https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/",
+  "provider_attribution": "This uses Environment Agency flood and river level data from the real-time data API (Beta).",
+  "start_date": "2026-11-01",
+  "end_date": "2026-11-04",
+  "requested_at_utc": "2026-11-05T21:41:14.259994+00:00",
+  "stations": [
+    "1491TH",
+    "E42196",
+    "52157"
+  ],
+  "selection_frozen_before_fetch": true,
+  "files": [
+    {
+      "filename": "1491TH_station.json",
+      "kind": "station",
+      "station": "1491TH",
+      "url": "https://environment.data.gov.uk/flood-monitoring/id/stations/1491TH",
+      "final_url": "https://environment.data.gov.uk/flood-monitoring/id/stations/1491TH",
+      "sha256": "9b06ffd115499363811dfb78ed3ee899d442cf067cd705b5ff6c55c1871423b3",
+      "bytes": 5920,
+      "items_count": 1
+    },
+    {
+      "filename": "1491TH_measures.json",
+      "kind": "measures",
+      "station": "1491TH",
+      "url": "https://environment.data.gov.uk/flood-monitoring/id/stations/1491TH/measures",
+      "final_url": "https://environment.data.gov.uk/flood-monitoring/id/stations/1491TH/measures",
+      "sha256": "6ef8dacd8d64d123021169594839a0b4b6163fc3014cb401d4612754c1e3c0d6",
+      "bytes": 2965,
+      "items_count": 2
+    },
+    {
+      "filename": "1491TH_readings.json",
+      "kind": "readings",
+      "station": "1491TH",
+      "url": "https://environment.data.gov.uk/flood-monitoring/id/stations/1491TH/readings?startdate=2026-11-01&enddate=2026-11-04&_limit=10000",
+      "final_url": "https://environment.data.gov.uk/flood-monitoring/id/stations/1491TH/readings?startdate=2026-11-01&enddate=2026-11-04&_limit=10000",
+      "sha256": "c2a9b46cf696397cb4c7d50cfe5ec6a3ff0db1966e87b8bbce7ecf23bc023443",
+      "bytes": 248242,
+      "items_count": 768
+    },
+    {
+      "filename": "E42196_station.json",
+      "kind": "station",
+      "station": "E42196",
+      "url": "https://environment.data.gov.uk/flood-monitoring/id/stations/E42196",
+      "final_url": "https://environment.data.gov.uk/flood-monitoring/id/stations/E42196",
+      "sha256": "38318487d2a83fc881e0f17f14f84267bb77d6bc8a6bc870f530d09051e9707f",
+      "bytes": 3216,
+      "items_count": 1
+    },
+    {
+      "filename": "E42196_measures.json",
+      "kind": "measures",
+      "station": "E42196",
+      "url": "https://environment.data.gov.uk/flood-monitoring/id/stations/E42196/measures",
+      "final_url": "https://environment.data.gov.uk/flood-monitoring/id/stations/E42196/measures",
+      "sha256": "87772831e02896515326ef0e39f97f13e6f8fe5044162a7d480eccff556b4ec3",
+      "bytes": 1869,
+      "items_count": 1
+    },
+    {
+      "filename": "E42196_readings.json",
+      "kind": "readings",
+      "station": "E42196",
+      "url": "https://environment.data.gov.uk/flood-monitoring/id/stations/E42196/readings?startdate=2026-11-01&enddate=2026-11-04&_limit=10000",
+      "final_url": "https://environment.data.gov.uk/flood-monitoring/id/stations/E42196/readings?startdate=2026-11-01&enddate=2026-11-04&_limit=10000",
+      "sha256": "be0159252ec21ae1d970d01e586747f88f57da59eb9cfc97b03de09ef2b8d3f3",
+      "bytes": 127496,
+      "items_count": 383
+    },
+    {
+      "filename": "52157_station.json",
+      "kind": "station",
+      "station": "52157",
+      "url": "https://environment.data.gov.uk/flood-monitoring/id/stations/52157",
+      "final_url": "https://environment.data.gov.uk/flood-monitoring/id/stations/52157",
+      "sha256": "62b280c1ece07082ce81aaa57616fa0e4fffc0f07223a8cce23ec80162d58a5b",
+      "bytes": 4582,
+      "items_count": 1
+    },
+    {
+      "filename": "52157_measures.json",
+      "kind": "measures",
+      "station": "52157",
+      "url": "https://environment.data.gov.uk/flood-monitoring/id/stations/52157/measures",
+      "final_url": "https://environment.data.gov.uk/flood-monitoring/id/stations/52157/measures",
+      "sha256": "ebb2f1e1f0df1c4ed63df4bf587876ea4670b5c8aded952c46e9ee4886362867",
+      "bytes": 2380,
+      "items_count": 2
+    },
+    {
+      "filename": "52157_readings.json",
+      "kind": "readings",
+      "station": "52157",
+      "url": "https://environment.data.gov.uk/flood-monitoring/id/stations/52157/readings?startdate=2026-11-01&enddate=2026-11-04&_limit=10000",
+      "final_url": "https://environment.data.gov.uk/flood-monitoring/id/stations/52157/readings?startdate=2026-11-01&enddate=2026-11-04&_limit=10000",
+      "sha256": "18bf8f053e72e02405db5720877ece6b0a013276c42e80ed74fe4867b178b7ed",
+      "bytes": 122021,
+      "items_count": 383
+    }
+  ],
+  "errors": [],
+  "status": "COMPLETE"
+}
