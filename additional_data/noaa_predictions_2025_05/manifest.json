@@ -1,0 +1,69 @@
+{
+  "analysis_status": "post_hoc_May_2025_comparator",
+  "provenance_note": "Official predictions retrieved for retrospective comparison; not a prediction vintage available in May 2025.",
+  "entries": [
+    {
+      "station": "8518750",
+      "file": "8518750_2025-05-01_2025-05-30_predictions.json",
+      "url": "https://api.tidesandcurrents.noaa.gov/api/prod/datagetter?product=predictions&application=hydrometric_research_revision&begin_date=20250501&end_date=20250530&station=8518750&datum=MSL&units=metric&time_zone=gmt&interval=6&format=json",
+      "parameters": {
+        "product": "predictions",
+        "application": "hydrometric_research_revision",
+        "begin_date": "20250501",
+        "end_date": "20250530",
+        "station": "8518750",
+        "datum": "MSL",
+        "units": "metric",
+        "time_zone": "gmt",
+        "interval": "6",
+        "format": "json"
+      },
+      "retrieved_at_utc": "2026-12-03T12:32:25.096490+00:00",
+      "bytes": 276342,
+      "sha256": "08fbf94d43b9de89027fea25390b6ad6a8cfb1ace3fa445f241864ffc65a36ba",
+      "records": 7200
+    },
+    {
+      "station": "8724580",
+      "file": "8724580_2025-05-01_2025-05-30_predictions.json",
+      "url": "https://api.tidesandcurrents.noaa.gov/api/prod/datagetter?product=predictions&application=hydrometric_research_revision&begin_date=20250501&end_date=20250530&station=8724580&datum=MSL&units=metric&time_zone=gmt&interval=6&format=json",
+      "parameters": {
+        "product": "predictions",
+        "application": "hydrometric_research_revision",
+        "begin_date": "20250501",
+        "end_date": "20250530",
+        "station": "8724580",
+        "datum": "MSL",
+        "units": "metric",
+        "time_zone": "gmt",
+        "interval": "6",
+        "format": "json"
+      },
+      "retrieved_at_utc": "2026-12-03T12:32:29.822429+00:00",
+      "bytes": 276988,
+      "sha256": "59b266c58424ecb7d43acacd2767ae9eca231ee20c6c0b5b2ce2c65ea18f9cf3",
+      "records": 7200
+    },
+    {
+      "station": "9414290",
+      "file": "9414290_2025-05-01_2025-05-30_predictions.json",
+      "url": "https://api.tidesandcurrents.noaa.gov/api/prod/datagetter?product=predictions&application=hydrometric_research_revision&begin_date=20250501&end_date=20250530&station=9414290&datum=MSL&units=metric&time_zone=gmt&interval=6&format=json",
+      "parameters": {
+        "product": "predictions",
+        "application": "hydrometric_research_revision",
+        "begin_date": "20250501",
+        "end_date": "20250530",
+        "station": "9414290",
+        "datum": "MSL",
+        "units": "metric",
+        "time_zone": "gmt",
+        "interval": "6",
+        "format": "json"
+      },
+      "retrieved_at_utc": "2026-12-03T12:32:34.490538+00:00",
+      "bytes": 276170,
+      "sha256": "eef53e16a0c0a933be2ca753a9e22c9845604a73628a9e984f2d9e7c5f774b49",
+      "records": 7200
+    }
+  ]
+}
