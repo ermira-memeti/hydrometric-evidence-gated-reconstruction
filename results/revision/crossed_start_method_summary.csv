@@ -1,0 +1,6 @@
+method,n,mean_nmae_equal_gap,mean_nmae_equal_station,interpretation
+persistence,2294,0.24590098792971463,0.24006716963033714,posthoc_crossed_masks_same_May_observations
+linear,2294,0.10283156080892676,0.09925507709721089,posthoc_crossed_masks_same_May_observations
+pchip,2294,0.08613657981931812,0.08329855390665086,posthoc_crossed_masks_same_May_observations
+harmonic,2294,0.2641003617877693,0.27874897458980713,posthoc_crossed_masks_same_May_observations
+adaptive,2294,0.06248397958081324,0.06064645336998152,posthoc_crossed_masks_same_May_observations

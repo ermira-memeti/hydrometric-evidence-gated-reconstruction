@@ -1,0 +1,7 @@
+method,n,rmse_available_cases,mean_per_gap_nrmse_equal_gap,mean_per_gap_nrmse_equal_station,note
+adaptive,576,576,0.0732212213153669,0.07106240697681233,preserved_per_gap_rmse_divided_by_frozen_station_iqr
+harmonic,576,576,0.2726864106539456,0.28587272873142766,preserved_per_gap_rmse_divided_by_frozen_station_iqr
+linear,576,576,0.12024510669117945,0.11620533693759239,preserved_per_gap_rmse_divided_by_frozen_station_iqr
+localtrend,576,0,,,not_archived
+pchip,576,576,0.10153701202792922,0.09833463368660851,preserved_per_gap_rmse_divided_by_frozen_station_iqr
+persistence,576,576,0.29675651643116335,0.2891472016884189,preserved_per_gap_rmse_divided_by_frozen_station_iqr

@@ -1,0 +1,52 @@
+{
+  "script": "run_statistical_revision.py",
+  "script_sha256": "f9b9b68091151fbaca0afa9621a93a62fc41a267fccf47c2fc542f7bd34f5922",
+  "python": "3.12.16",
+  "numpy": "2.3.5",
+  "pandas": "2.2.3",
+  "seed": 20261109,
+  "replicates": 2000,
+  "tie_tolerance_nmae": 1e-12,
+  "input_hashes": {
+    "adaptive": {
+      "path": "analysis/verified_results/phase20_frozen_adaptive.csv",
+      "sha256": "a73d5c51e11fd23d88753a70568b9e0530823aeda2f81fe980d51b8c8851dad3"
+    },
+    "baselines": {
+      "path": "analysis/verified_results/phase20_all_methods.csv",
+      "sha256": "4f1e8bcd3e07ea7e479719f8b69e74604dc14dfcf916b50749d7fb7a1eaae46a"
+    },
+    "localtrend": {
+      "path": "inputs/phase21_exploratory_replay_per_case.csv",
+      "sha256": "2e6bb84a929077cdadee572219a33d4a3cf5cdc07224cfcb72d7c0a3faea76b1"
+    },
+    "quantiles": {
+      "path": "analysis/phase20_output/frozen_inputs/phase19_interval_quantiles.csv",
+      "sha256": "b46617efd8e5f9d688dabc9d8a324c1de8db744a22881f61d79cc0084485d99e"
+    },
+    "profiles": {
+      "path": "analysis/phase20_output/frozen_inputs/phase18_series_profiles.csv",
+      "sha256": "796ebab14696d44f579104a66f86f351f89b62d1f7ff146f6be99871ca256252"
+    },
+    "protocol": {
+      "path": "analysis/phase20_output/PROTOCOL_FROZEN.md",
+      "sha256": "b78d52a2b39de2ca464bfaf487b182c7597551784262cba695d11e3e0629b6af"
+    },
+    "config": {
+      "path": "analysis/phase20_output/FROZEN_CONFIG.json",
+      "sha256": "c6a1657af9cf82572232a5b41c0043b65e70ee7e0be2c4995bca415278c204e9"
+    }
+  },
+  "interpretation": "No new observations; no retuning. Bootstrap intervals describe resampling of six archived five-day blocks, not population generalization.",
+  "gate_note": "The released accepted_primary_gate column is the legacy station-q/0.15 gate. MAIN uses frozen conservative-q/0.30.",
+  "physical_units_note": "Physical-unit errors are reported separately by station; localtrend MAE is recovered by multiplying NMAE by that case's verified frozen IQR.",
+  "quantile_note": "Empirical medians/p90 and percentile bootstrap bounds use NumPy/pandas linear interpolation.",
+  "zero_denominator_note": "Empty accepted strata have undefined coverage/risk (blank CSV or JSON null), not zero risk.",
+  "limitations": [
+    "Only five stations and one 30-day cohort.",
+    "Only six calendar blocks; block length is fixed at the archived five days.",
+    "Localtrend is a posthoc comparator.",
+    "Conditional acceptance coverage is descriptive; no selective coverage guarantee.",
+    "The 0.01-ft floor is a posthoc acceptance-allowance sensitivity, not an instrument accuracy specification or an uncertainty recalibration."
+  ]
+}

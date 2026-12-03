@@ -1,0 +1,12 @@
+allowable_halfwidth_floor_ft,frozen_iqr_ft,original_normalized_allowance,actual_allowable_halfwidth_ft,n,accepted,acceptance,accepted_covered,accepted_coverage,accepted_primary_exceedances,accepted_primary_exceedance_fraction,accepted_mae_ft,interpretation
+0.0,0.04,0.15,0.006,120,0,0.0,0,,0,,,posthoc_allowance_sensitivity_frozen_intervals_not_recalibrated
+0.006,0.04,0.15,0.006,120,0,0.0,0,,0,,,posthoc_allowance_sensitivity_frozen_intervals_not_recalibrated
+0.01,0.04,0.15,0.01,120,28,0.23333333333333334,16,0.5714285714285714,0,0.0,0.004494047619047572,posthoc_allowance_sensitivity_frozen_intervals_not_recalibrated
+0.012,0.04,0.15,0.012,120,28,0.23333333333333334,16,0.5714285714285714,0,0.0,0.004494047619047572,posthoc_allowance_sensitivity_frozen_intervals_not_recalibrated
+0.015,0.04,0.15,0.015,120,28,0.23333333333333334,16,0.5714285714285714,0,0.0,0.004494047619047572,posthoc_allowance_sensitivity_frozen_intervals_not_recalibrated
+0.02,0.04,0.15,0.02,120,37,0.30833333333333335,25,0.6756756756756757,0,0.0,0.004346846846846811,posthoc_allowance_sensitivity_frozen_intervals_not_recalibrated
+0.025,0.04,0.15,0.025,120,37,0.30833333333333335,25,0.6756756756756757,0,0.0,0.004346846846846811,posthoc_allowance_sensitivity_frozen_intervals_not_recalibrated
+0.03,0.04,0.15,0.03,120,37,0.30833333333333335,25,0.6756756756756757,0,0.0,0.004346846846846811,posthoc_allowance_sensitivity_frozen_intervals_not_recalibrated
+0.05,0.04,0.15,0.05,120,63,0.525,51,0.8095238095238095,0,0.0,0.0052997557997559374,posthoc_allowance_sensitivity_frozen_intervals_not_recalibrated
+0.075,0.04,0.15,0.075,120,87,0.725,75,0.8620689655172413,0,0.0,0.005870916652526115,posthoc_allowance_sensitivity_frozen_intervals_not_recalibrated
+0.1,0.04,0.15,0.1,120,89,0.7416666666666667,77,0.8651685393258427,0,0.0,0.005815188764627236,posthoc_allowance_sensitivity_frozen_intervals_not_recalibrated

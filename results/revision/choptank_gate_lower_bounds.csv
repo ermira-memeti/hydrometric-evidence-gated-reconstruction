@@ -1,0 +1,5 @@
+gap_minutes,station_quantile,min_visible_scale_ft,min_halfwidth_ft,original_allowed_halfwidth_ft,zero_acceptance_structurally_inevitable
+30,10.0,0.002,0.02,0.006,True
+60,5.0,0.002,0.01,0.006,True
+180,5.0,0.002,0.01,0.006,True
+360,25.0,0.002,0.05,0.006,True
