@@ -1,0 +1,11 @@
+metric,estimate_equal_station,lower_2_5,upper_97_5,replicates,seed,block_days,blocks,final_block_days,valid_replicates,undefined_replicates,interpretation
+persistence,0.22161455006025715,0.20861415632305255,0.2365877749623182,2000,20261203,5,43,4,1995,5,descriptive_resampling_no_population_generalization
+linear,0.08590152154026898,0.08186492537299994,0.09031586123282835,2000,20261203,5,43,4,1995,5,descriptive_resampling_no_population_generalization
+pchip,0.07214476844679557,0.06820644985027446,0.07648013200958217,2000,20261203,5,43,4,1995,5,descriptive_resampling_no_population_generalization
+harmonic,0.2748686552306888,0.2040982370873184,0.3635229147211121,2000,20261203,5,43,4,1995,5,descriptive_resampling_no_population_generalization
+localtrend,0.04646591875488418,0.04397735947694388,0.049427413349322165,2000,20261203,5,43,4,1995,5,descriptive_resampling_no_population_generalization
+original_selector,0.050724842425980944,0.047860347655226364,0.054048468473278904,2000,20261203,5,43,4,1995,5,descriptive_resampling_no_population_generalization
+expanded_selector,0.04451011853948344,0.04183963553244604,0.04765539910910412,2000,20261203,5,43,4,1995,5,descriptive_resampling_no_population_generalization
+expanded_minus_pchip,-0.027634649907312132,-0.030664592237273372,-0.024496316138190716,2000,20261203,5,43,4,1995,5,descriptive_resampling_no_population_generalization
+expanded_minus_original,-0.006214723886497506,-0.00737806059258176,-0.0049684797313596625,2000,20261203,5,43,4,1995,5,descriptive_resampling_no_population_generalization
+expanded_minus_localtrend,-0.0019558002154007395,-0.003494020264730588,-0.00039771953088716365,2000,20261203,5,43,4,1995,5,descriptive_resampling_no_population_generalization
