@@ -1,0 +1,320 @@
+{
+  "created_utc": "2026-12-03T12:36:11.889566+00:00",
+  "tasks": [
+    {
+      "task_id": "NOAA_8518750_06",
+      "provider": "NOAA",
+      "station": "8518750",
+      "first_date": "2025-06-01",
+      "last_date": "2025-06-30",
+      "url": "https://api.tidesandcurrents.noaa.gov/api/prod/datagetter?begin_date=20250601&end_date=20250630&station=8518750&product=water_level&datum=MSL&units=metric&time_zone=gmt&format=json&application=HydrometricAdditionalPeriod2025",
+      "basename": "raw/NOAA/8518750_2025-06-01_2025-06-30"
+    },
+    {
+      "task_id": "NOAA_8518750_07",
+      "provider": "NOAA",
+      "station": "8518750",
+      "first_date": "2025-07-01",
+      "last_date": "2025-07-31",
+      "url": "https://api.tidesandcurrents.noaa.gov/api/prod/datagetter?begin_date=20250701&end_date=20250731&station=8518750&product=water_level&datum=MSL&units=metric&time_zone=gmt&format=json&application=HydrometricAdditionalPeriod2025",
+      "basename": "raw/NOAA/8518750_2025-07-01_2025-07-31"
+    },
+    {
+      "task_id": "NOAA_8518750_08",
+      "provider": "NOAA",
+      "station": "8518750",
+      "first_date": "2025-08-01",
+      "last_date": "2025-08-31",
+      "url": "https://api.tidesandcurrents.noaa.gov/api/prod/datagetter?begin_date=20250801&end_date=20250831&station=8518750&product=water_level&datum=MSL&units=metric&time_zone=gmt&format=json&application=HydrometricAdditionalPeriod2025",
+      "basename": "raw/NOAA/8518750_2025-08-01_2025-08-31"
+    },
+    {
+      "task_id": "NOAA_8518750_09",
+      "provider": "NOAA",
+      "station": "8518750",
+      "first_date": "2025-09-01",
+      "last_date": "2025-09-30",
+      "url": "https://api.tidesandcurrents.noaa.gov/api/prod/datagetter?begin_date=20250901&end_date=20250930&station=8518750&product=water_level&datum=MSL&units=metric&time_zone=gmt&format=json&application=HydrometricAdditionalPeriod2025",
+      "basename": "raw/NOAA/8518750_2025-09-01_2025-09-30"
+    },
+    {
+      "task_id": "NOAA_8518750_10",
+      "provider": "NOAA",
+      "station": "8518750",
+      "first_date": "2025-10-01",
+      "last_date": "2025-10-31",
+      "url": "https://api.tidesandcurrents.noaa.gov/api/prod/datagetter?begin_date=20251001&end_date=20251031&station=8518750&product=water_level&datum=MSL&units=metric&time_zone=gmt&format=json&application=HydrometricAdditionalPeriod2025",
+      "basename": "raw/NOAA/8518750_2025-10-01_2025-10-31"
+    },
+    {
+      "task_id": "NOAA_8518750_11",
+      "provider": "NOAA",
+      "station": "8518750",
+      "first_date": "2025-11-01",
+      "last_date": "2025-11-30",
+      "url": "https://api.tidesandcurrents.noaa.gov/api/prod/datagetter?begin_date=20251101&end_date=20251130&station=8518750&product=water_level&datum=MSL&units=metric&time_zone=gmt&format=json&application=HydrometricAdditionalPeriod2025",
+      "basename": "raw/NOAA/8518750_2025-11-01_2025-11-30"
+    },
+    {
+      "task_id": "NOAA_8518750_12",
+      "provider": "NOAA",
+      "station": "8518750",
+      "first_date": "2025-12-01",
+      "last_date": "2025-12-31",
+      "url": "https://api.tidesandcurrents.noaa.gov/api/prod/datagetter?begin_date=20251201&end_date=20251231&station=8518750&product=water_level&datum=MSL&units=metric&time_zone=gmt&format=json&application=HydrometricAdditionalPeriod2025",
+      "basename": "raw/NOAA/8518750_2025-12-01_2025-12-31"
+    },
+    {
+      "task_id": "NOAA_8724580_06",
+      "provider": "NOAA",
+      "station": "8724580",
+      "first_date": "2025-06-01",
+      "last_date": "2025-06-30",
+      "url": "https://api.tidesandcurrents.noaa.gov/api/prod/datagetter?begin_date=20250601&end_date=20250630&station=8724580&product=water_level&datum=MSL&units=metric&time_zone=gmt&format=json&application=HydrometricAdditionalPeriod2025",
+      "basename": "raw/NOAA/8724580_2025-06-01_2025-06-30"
+    },
+    {
+      "task_id": "NOAA_8724580_07",
+      "provider": "NOAA",
+      "station": "8724580",
+      "first_date": "2025-07-01",
+      "last_date": "2025-07-31",
+      "url": "https://api.tidesandcurrents.noaa.gov/api/prod/datagetter?begin_date=20250701&end_date=20250731&station=8724580&product=water_level&datum=MSL&units=metric&time_zone=gmt&format=json&application=HydrometricAdditionalPeriod2025",
+      "basename": "raw/NOAA/8724580_2025-07-01_2025-07-31"
+    },
+    {
+      "task_id": "NOAA_8724580_08",
+      "provider": "NOAA",
+      "station": "8724580",
+      "first_date": "2025-08-01",
+      "last_date": "2025-08-31",
+      "url": "https://api.tidesandcurrents.noaa.gov/api/prod/datagetter?begin_date=20250801&end_date=20250831&station=8724580&product=water_level&datum=MSL&units=metric&time_zone=gmt&format=json&application=HydrometricAdditionalPeriod2025",
+      "basename": "raw/NOAA/8724580_2025-08-01_2025-08-31"
+    },
+    {
+      "task_id": "NOAA_8724580_09",
+      "provider": "NOAA",
+      "station": "8724580",
+      "first_date": "2025-09-01",
+      "last_date": "2025-09-30",
+      "url": "https://api.tidesandcurrents.noaa.gov/api/prod/datagetter?begin_date=20250901&end_date=20250930&station=8724580&product=water_level&datum=MSL&units=metric&time_zone=gmt&format=json&application=HydrometricAdditionalPeriod2025",
+      "basename": "raw/NOAA/8724580_2025-09-01_2025-09-30"
+    },
+    {
+      "task_id": "NOAA_8724580_10",
+      "provider": "NOAA",
+      "station": "8724580",
+      "first_date": "2025-10-01",
+      "last_date": "2025-10-31",
+      "url": "https://api.tidesandcurrents.noaa.gov/api/prod/datagetter?begin_date=20251001&end_date=20251031&station=8724580&product=water_level&datum=MSL&units=metric&time_zone=gmt&format=json&application=HydrometricAdditionalPeriod2025",
+      "basename": "raw/NOAA/8724580_2025-10-01_2025-10-31"
+    },
+    {
+      "task_id": "NOAA_8724580_11",
+      "provider": "NOAA",
+      "station": "8724580",
+      "first_date": "2025-11-01",
+      "last_date": "2025-11-30",
+      "url": "https://api.tidesandcurrents.noaa.gov/api/prod/datagetter?begin_date=20251101&end_date=20251130&station=8724580&product=water_level&datum=MSL&units=metric&time_zone=gmt&format=json&application=HydrometricAdditionalPeriod2025",
+      "basename": "raw/NOAA/8724580_2025-11-01_2025-11-30"
+    },
+    {
+      "task_id": "NOAA_8724580_12",
+      "provider": "NOAA",
+      "station": "8724580",
+      "first_date": "2025-12-01",
+      "last_date": "2025-12-31",
+      "url": "https://api.tidesandcurrents.noaa.gov/api/prod/datagetter?begin_date=20251201&end_date=20251231&station=8724580&product=water_level&datum=MSL&units=metric&time_zone=gmt&format=json&application=HydrometricAdditionalPeriod2025",
+      "basename": "raw/NOAA/8724580_2025-12-01_2025-12-31"
+    },
+    {
+      "task_id": "NOAA_9414290_06",
+      "provider": "NOAA",
+      "station": "9414290",
+      "first_date": "2025-06-01",
+      "last_date": "2025-06-30",
+      "url": "https://api.tidesandcurrents.noaa.gov/api/prod/datagetter?begin_date=20250601&end_date=20250630&station=9414290&product=water_level&datum=MSL&units=metric&time_zone=gmt&format=json&application=HydrometricAdditionalPeriod2025",
+      "basename": "raw/NOAA/9414290_2025-06-01_2025-06-30"
+    },
+    {
+      "task_id": "NOAA_9414290_07",
+      "provider": "NOAA",
+      "station": "9414290",
+      "first_date": "2025-07-01",
+      "last_date": "2025-07-31",
+      "url": "https://api.tidesandcurrents.noaa.gov/api/prod/datagetter?begin_date=20250701&end_date=20250731&station=9414290&product=water_level&datum=MSL&units=metric&time_zone=gmt&format=json&application=HydrometricAdditionalPeriod2025",
+      "basename": "raw/NOAA/9414290_2025-07-01_2025-07-31"
+    },
+    {
+      "task_id": "NOAA_9414290_08",
+      "provider": "NOAA",
+      "station": "9414290",
+      "first_date": "2025-08-01",
+      "last_date": "2025-08-31",
+      "url": "https://api.tidesandcurrents.noaa.gov/api/prod/datagetter?begin_date=20250801&end_date=20250831&station=9414290&product=water_level&datum=MSL&units=metric&time_zone=gmt&format=json&application=HydrometricAdditionalPeriod2025",
+      "basename": "raw/NOAA/9414290_2025-08-01_2025-08-31"
+    },
+    {
+      "task_id": "NOAA_9414290_09",
+      "provider": "NOAA",
+      "station": "9414290",
+      "first_date": "2025-09-01",
+      "last_date": "2025-09-30",
+      "url": "https://api.tidesandcurrents.noaa.gov/api/prod/datagetter?begin_date=20250901&end_date=20250930&station=9414290&product=water_level&datum=MSL&units=metric&time_zone=gmt&format=json&application=HydrometricAdditionalPeriod2025",
+      "basename": "raw/NOAA/9414290_2025-09-01_2025-09-30"
+    },
+    {
+      "task_id": "NOAA_9414290_10",
+      "provider": "NOAA",
+      "station": "9414290",
+      "first_date": "2025-10-01",
+      "last_date": "2025-10-31",
+      "url": "https://api.tidesandcurrents.noaa.gov/api/prod/datagetter?begin_date=20251001&end_date=20251031&station=9414290&product=water_level&datum=MSL&units=metric&time_zone=gmt&format=json&application=HydrometricAdditionalPeriod2025",
+      "basename": "raw/NOAA/9414290_2025-10-01_2025-10-31"
+    },
+    {
+      "task_id": "NOAA_9414290_11",
+      "provider": "NOAA",
+      "station": "9414290",
+      "first_date": "2025-11-01",
+      "last_date": "2025-11-30",
+      "url": "https://api.tidesandcurrents.noaa.gov/api/prod/datagetter?begin_date=20251101&end_date=20251130&station=9414290&product=water_level&datum=MSL&units=metric&time_zone=gmt&format=json&application=HydrometricAdditionalPeriod2025",
+      "basename": "raw/NOAA/9414290_2025-11-01_2025-11-30"
+    },
+    {
+      "task_id": "NOAA_9414290_12",
+      "provider": "NOAA",
+      "station": "9414290",
+      "first_date": "2025-12-01",
+      "last_date": "2025-12-31",
+      "url": "https://api.tidesandcurrents.noaa.gov/api/prod/datagetter?begin_date=20251201&end_date=20251231&station=9414290&product=water_level&datum=MSL&units=metric&time_zone=gmt&format=json&application=HydrometricAdditionalPeriod2025",
+      "basename": "raw/NOAA/9414290_2025-12-01_2025-12-31"
+    },
+    {
+      "task_id": "USGS_USGS-01491000_06",
+      "provider": "USGS",
+      "station": "USGS-01491000",
+      "first_date": "2025-06-01",
+      "last_date": "2025-06-30",
+      "url": "https://api.waterdata.usgs.gov/ogcapi/v1/collections/continuous/items?f=json&monitoring_location_id=USGS-01491000&parameter_code=00065&datetime=2025-06-01T00%3A00%3A00Z%2F2025-06-30T23%3A59%3A59Z&limit=10000",
+      "basename": "raw/USGS/USGS-01491000_2025-06-01_2025-06-30"
+    },
+    {
+      "task_id": "USGS_USGS-01491000_07",
+      "provider": "USGS",
+      "station": "USGS-01491000",
+      "first_date": "2025-07-01",
+      "last_date": "2025-07-31",
+      "url": "https://api.waterdata.usgs.gov/ogcapi/v1/collections/continuous/items?f=json&monitoring_location_id=USGS-01491000&parameter_code=00065&datetime=2025-07-01T00%3A00%3A00Z%2F2025-07-31T23%3A59%3A59Z&limit=10000",
+      "basename": "raw/USGS/USGS-01491000_2025-07-01_2025-07-31"
+    },
+    {
+      "task_id": "USGS_USGS-01491000_08",
+      "provider": "USGS",
+      "station": "USGS-01491000",
+      "first_date": "2025-08-01",
+      "last_date": "2025-08-31",
+      "url": "https://api.waterdata.usgs.gov/ogcapi/v1/collections/continuous/items?f=json&monitoring_location_id=USGS-01491000&parameter_code=00065&datetime=2025-08-01T00%3A00%3A00Z%2F2025-08-31T23%3A59%3A59Z&limit=10000",
+      "basename": "raw/USGS/USGS-01491000_2025-08-01_2025-08-31"
+    },
+    {
+      "task_id": "USGS_USGS-01491000_09",
+      "provider": "USGS",
+      "station": "USGS-01491000",
+      "first_date": "2025-09-01",
+      "last_date": "2025-09-30",
+      "url": "https://api.waterdata.usgs.gov/ogcapi/v1/collections/continuous/items?f=json&monitoring_location_id=USGS-01491000&parameter_code=00065&datetime=2025-09-01T00%3A00%3A00Z%2F2025-09-30T23%3A59%3A59Z&limit=10000",
+      "basename": "raw/USGS/USGS-01491000_2025-09-01_2025-09-30"
+    },
+    {
+      "task_id": "USGS_USGS-01491000_10",
+      "provider": "USGS",
+      "station": "USGS-01491000",
+      "first_date": "2025-10-01",
+      "last_date": "2025-10-31",
+      "url": "https://api.waterdata.usgs.gov/ogcapi/v1/collections/continuous/items?f=json&monitoring_location_id=USGS-01491000&parameter_code=00065&datetime=2025-10-01T00%3A00%3A00Z%2F2025-10-31T23%3A59%3A59Z&limit=10000",
+      "basename": "raw/USGS/USGS-01491000_2025-10-01_2025-10-31"
+    },
+    {
+      "task_id": "USGS_USGS-01491000_11",
+      "provider": "USGS",
+      "station": "USGS-01491000",
+      "first_date": "2025-11-01",
+      "last_date": "2025-11-30",
+      "url": "https://api.waterdata.usgs.gov/ogcapi/v1/collections/continuous/items?f=json&monitoring_location_id=USGS-01491000&parameter_code=00065&datetime=2025-11-01T00%3A00%3A00Z%2F2025-11-30T23%3A59%3A59Z&limit=10000",
+      "basename": "raw/USGS/USGS-01491000_2025-11-01_2025-11-30"
+    },
+    {
+      "task_id": "USGS_USGS-01491000_12",
+      "provider": "USGS",
+      "station": "USGS-01491000",
+      "first_date": "2025-12-01",
+      "last_date": "2025-12-31",
+      "url": "https://api.waterdata.usgs.gov/ogcapi/v1/collections/continuous/items?f=json&monitoring_location_id=USGS-01491000&parameter_code=00065&datetime=2025-12-01T00%3A00%3A00Z%2F2025-12-31T23%3A59%3A59Z&limit=10000",
+      "basename": "raw/USGS/USGS-01491000_2025-12-01_2025-12-31"
+    },
+    {
+      "task_id": "USGS_USGS-01646500_06",
+      "provider": "USGS",
+      "station": "USGS-01646500",
+      "first_date": "2025-06-01",
+      "last_date": "2025-06-30",
+      "url": "https://api.waterdata.usgs.gov/ogcapi/v1/collections/continuous/items?f=json&monitoring_location_id=USGS-01646500&parameter_code=00065&datetime=2025-06-01T00%3A00%3A00Z%2F2025-06-30T23%3A59%3A59Z&limit=10000",
+      "basename": "raw/USGS/USGS-01646500_2025-06-01_2025-06-30"
+    },
+    {
+      "task_id": "USGS_USGS-01646500_07",
+      "provider": "USGS",
+      "station": "USGS-01646500",
+      "first_date": "2025-07-01",
+      "last_date": "2025-07-31",
+      "url": "https://api.waterdata.usgs.gov/ogcapi/v1/collections/continuous/items?f=json&monitoring_location_id=USGS-01646500&parameter_code=00065&datetime=2025-07-01T00%3A00%3A00Z%2F2025-07-31T23%3A59%3A59Z&limit=10000",
+      "basename": "raw/USGS/USGS-01646500_2025-07-01_2025-07-31"
+    },
+    {
+      "task_id": "USGS_USGS-01646500_08",
+      "provider": "USGS",
+      "station": "USGS-01646500",
+      "first_date": "2025-08-01",
+      "last_date": "2025-08-31",
+      "url": "https://api.waterdata.usgs.gov/ogcapi/v1/collections/continuous/items?f=json&monitoring_location_id=USGS-01646500&parameter_code=00065&datetime=2025-08-01T00%3A00%3A00Z%2F2025-08-31T23%3A59%3A59Z&limit=10000",
+      "basename": "raw/USGS/USGS-01646500_2025-08-01_2025-08-31"
+    },
+    {
+      "task_id": "USGS_USGS-01646500_09",
+      "provider": "USGS",
+      "station": "USGS-01646500",
+      "first_date": "2025-09-01",
+      "last_date": "2025-09-30",
+      "url": "https://api.waterdata.usgs.gov/ogcapi/v1/collections/continuous/items?f=json&monitoring_location_id=USGS-01646500&parameter_code=00065&datetime=2025-09-01T00%3A00%3A00Z%2F2025-09-30T23%3A59%3A59Z&limit=10000",
+      "basename": "raw/USGS/USGS-01646500_2025-09-01_2025-09-30"
+    },
+    {
+      "task_id": "USGS_USGS-01646500_10",
+      "provider": "USGS",
+      "station": "USGS-01646500",
+      "first_date": "2025-10-01",
+      "last_date": "2025-10-31",
+      "url": "https://api.waterdata.usgs.gov/ogcapi/v1/collections/continuous/items?f=json&monitoring_location_id=USGS-01646500&parameter_code=00065&datetime=2025-10-01T00%3A00%3A00Z%2F2025-10-31T23%3A59%3A59Z&limit=10000",
+      "basename": "raw/USGS/USGS-01646500_2025-10-01_2025-10-31"
+    },
+    {
+      "task_id": "USGS_USGS-01646500_11",
+      "provider": "USGS",
+      "station": "USGS-01646500",
+      "first_date": "2025-11-01",
+      "last_date": "2025-11-30",
+      "url": "https://api.waterdata.usgs.gov/ogcapi/v1/collections/continuous/items?f=json&monitoring_location_id=USGS-01646500&parameter_code=00065&datetime=2025-11-01T00%3A00%3A00Z%2F2025-11-30T23%3A59%3A59Z&limit=10000",
+      "basename": "raw/USGS/USGS-01646500_2025-11-01_2025-11-30"
+    },
+    {
+      "task_id": "USGS_USGS-01646500_12",
+      "provider": "USGS",
+      "station": "USGS-01646500",
+      "first_date": "2025-12-01",
+      "last_date": "2025-12-31",
+      "url": "https://api.waterdata.usgs.gov/ogcapi/v1/collections/continuous/items?f=json&monitoring_location_id=USGS-01646500&parameter_code=00065&datetime=2025-12-01T00%3A00%3A00Z%2F2025-12-31T23%3A59%3A59Z&limit=10000",
+      "basename": "raw/USGS/USGS-01646500_2025-12-01_2025-12-31"
+    }
+  ]
+}

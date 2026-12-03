@@ -1,0 +1,31 @@
+{
+  "frozen_utc": "2026-12-03T12:36:11.896762+00:00",
+  "engine_sha256": "1986c4f728971576f52c1e277c269d9d27dead75e619c16d5b2ac2d3b846bbd3",
+  "input_hashes": {
+    "historical/phase18/data/noaa_usgs_2024_canonical.csv": "2962e9822d35b8749863d3a626a6cbf7d674e26d95d09f50fecebd2574c0635a",
+    "historical/phase18/data/ea_2026_canonical.csv": "17a343609c58fe5f3f3f2ea7cc91bec33cf8eea5c4d71342174c2f0bcfc9dd65",
+    "analysis/P4_19_results_to_upload.zip": "f47056131d6c2fc52965e7dcafc69265596e309b39ec493d7d042ac5c5e5361e",
+    "analysis/phase20_output/frozen_inputs/phase18_calibration_quantiles.csv": "d8988412a2a481cecc621c51f738988e33d664e6f1ec126db1ea9bdd1ad1a8b0",
+    "analysis/phase20_output/frozen_inputs/phase18_frozen_reconstruction_source.py": "270c062f4db4be5e35abc86b4ce0faca2d03407f474f925bb7f461397d673f43",
+    "analysis/phase20_output/frozen_inputs/phase18_model_selection.csv": "c6a9e823de0fcfbbba36b2b0dcba7da5e13fa226b59014b6fb865d922a242183",
+    "analysis/phase20_output/frozen_inputs/phase18_protocol.json": "c064348ba4217bbb4ce1ee001606db083cde4d185b25436dc6d1efd70ac2d493",
+    "analysis/phase20_output/frozen_inputs/phase18_series_profiles.csv": "796ebab14696d44f579104a66f86f351f89b62d1f7ff146f6be99871ca256252",
+    "analysis/phase20_output/frozen_inputs/phase19_frozen_evaluation_source.py": "76ae4810e5546f0461ed359c3594cfd16295fae04e94b4e383231cf2dd92b58f",
+    "analysis/phase20_output/frozen_inputs/phase19_interval_quantiles.csv": "b46617efd8e5f9d688dabc9d8a324c1de8db744a22881f61d79cc0084485d99e",
+    "analysis/phase20_output/frozen_inputs/phase19_risk_screen_tuning.csv": "77f2ca954b63f3fc2d980dc65cd8b471585349652ee5472fd00aa4334223c9f0"
+  },
+  "design_hashes": {
+    "CONFIG.json": "e49ae2e0417e96aa4a939e5ea1e509a77b59fbec6749e925bc460c0016e0bb5c",
+    "PROTOCOL.md": "4be89c4c6e7a548a434d30828f8a103485e0a0430843dc4a87988805a7b90a11",
+    "calibration_cases.csv": "d040ced6380207bd9687e0c6e1eb79aeb541bfa2c167aac1d7faf82300eec186",
+    "frozen_quantiles.csv": "268477a979c80eb1ba2d93810964ba57c910a81ca7ca571f860518465b8c8ccb",
+    "original_quantile_reconciliation.csv": "8387bf1dda018a9c65f63d7aad8f480d46d7a1301b5f51e818b6e42d3bdd15bf",
+    "preacquisition_invariance_checks.csv": "e05993f777f3d01c847cdcc8387a45b48beece7c891badbfc3661e0fa9080e4d",
+    "profiles.csv": "fbec269723763db820e22189ba69a57a31fda86bcad9e31de6b2707f71fdaeef",
+    "request_plan.json": "0c2184f90c1e664f6982b7f01febf69859a99a9f778d1583513efa2847ec8950",
+    "selected_methods.csv": "ae0c7172ca13361e1e8310bf11a28f4c03eb70627ecf8bafafc21bf4d4d25323",
+    "training_cases.csv": "b82451b1d3aed6928b4dac0c0c7e2a297ea8c2c94546b11da82d3dea0133d5ef",
+    "training_scores.csv": "e3b11f8f217dfdc8558a894ddd442889ea426799e44667f0f3bab59f94f692c3"
+  },
+  "note": "Local hash record before acquisition in this execution; no external timestamp or original first-inspection claim."
+}

@@ -1,0 +1,103 @@
+{
+  "design_version": "additional-period-v1",
+  "created_utc": "2026-12-03T12:36:11.889358+00:00",
+  "label": "newly_acquired_additional_retrospective_period",
+  "external_preregistration": false,
+  "first_ever_inspection_established": false,
+  "dates": {
+    "first": "2025-06-01",
+    "last": "2025-12-31"
+  },
+  "days": 214,
+  "planned_windows": 4280,
+  "stations": {
+    "8518750": "NOAA",
+    "8724580": "NOAA",
+    "9414290": "NOAA",
+    "USGS-01491000": "USGS",
+    "USGS-01646500": "USGS"
+  },
+  "USGS_fixed_time_series_ids": {
+    "USGS-01491000": "e76f3d1ecbb2481f995d1ab3294b8119",
+    "USGS-01646500": "8a83eb3a3cbc4087b0c201cf07c0c76d"
+  },
+  "source_units": {
+    "NOAA": "m_relative_to_station_MSL",
+    "USGS": "ft_relative_to_local_gage_zero"
+  },
+  "sampling_minutes": {
+    "NOAA": 6,
+    "USGS": 15
+  },
+  "durations": [
+    30,
+    60,
+    180,
+    360
+  ],
+  "utc_start_hours": {
+    "30": 2,
+    "60": 7,
+    "180": 12,
+    "360": 17
+  },
+  "masking": "each window independently; four visible context samples each side; continuous series required",
+  "methods": [
+    "persistence",
+    "linear",
+    "pchip",
+    "harmonic",
+    "localtrend"
+  ],
+  "selection_candidates_in_tie_order": [
+    "linear",
+    "pchip",
+    "harmonic",
+    "localtrend"
+  ],
+  "selection_data": "original Phase18 training rows only, original seeded masks, cap12 per series/duration",
+  "calibration_data": "2024-09-08 through 2024-09-14 only; original seeded masks, cap18 per series/duration",
+  "localtrend": {
+    "lambda": 20.0,
+    "context_samples_each_side": 48,
+    "masked_observation_weights": 0
+  },
+  "conservative_quantile": "max(station q90, pooled five-series MAIN q90), each policy and duration",
+  "q90_rank": "ceil((n+1)*0.90), no interpolation; reject insufficient sample count",
+  "gate": {
+    "normalized_conservative_halfwidth_threshold": 0.3,
+    "retuned": false,
+    "interpretation": "inherited allowance; no risk guarantee for newly expanded selector"
+  },
+  "quality": {
+    "NOAA": "q=v AND f=0,0,0,0 AND finite value",
+    "USGS": "Approved AND fixed timeseriesID AND parameter00065 AND unitft AND finite value"
+  },
+  "future_context": "retrospective; context within contiguous observed segment and entire additional period, never crossing natural gaps",
+  "primary_aggregation": "mean per gap within each station, then equal average of five station means",
+  "secondary_aggregation": "equal gap; also month/station/duration strata",
+  "comparison_primary": "expanded_selector vs PCHIP; original_selector and fixed localtrend also reported",
+  "error_tolerances": {
+    "primary": {
+      "NOAA": 0.05,
+      "USGS": 0.1
+    },
+    "secondary": {
+      "NOAA": 0.1,
+      "USGS": 0.2
+    }
+  },
+  "bootstrap": {
+    "seed": 20261203,
+    "replicates": 2000,
+    "block_days": 5,
+    "design": "nonoverlapping calendar blocks anchored June1; independently sample43blocks within eachstation; finalblock4days; equalstationmeans"
+  },
+  "exclusions": "all planned but ineligible windows logged; no outcome-based exclusion or subperiod selection",
+  "limitations": [
+    "Design follows previous May2025 exploratory findings.",
+    "This does not establish original first-inspection chronology.",
+    "Five fixed stations; seven months; no 12-month/more-station/flow-regime claim.",
+    "No physical truth during natural outages."
+  ]
+}
