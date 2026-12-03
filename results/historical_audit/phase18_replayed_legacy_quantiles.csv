@@ -1,0 +1,5 @@
+gap_minutes,quantile_multiplier,n_calibration_windows,nominal_coverage,calibration_rule
+30,2.066676871241,108,0.9,pooled duration-specific max-gap standardized residual quantile
+60,2.5156854924193,107,0.9,pooled duration-specific max-gap standardized residual quantile
+180,1.79880192067155,67,0.9,pooled duration-specific max-gap standardized residual quantile
+360,1.69536423841059,39,0.9,pooled duration-specific max-gap standardized residual quantile

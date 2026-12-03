@@ -1,0 +1,10 @@
+field,n_comparisons,maximum_absolute_difference,absolute_tolerance,passed
+training_iqr,9,9.71445146547012e-17,5e-10,True
+quantile_multiplier,4,0,5e-10,True
+q_phase18_legacy,36,1.54631862869792e-12,5e-10,True
+q_phase19_pooled,36,8.83915163285565e-12,5e-10,True
+q_phase19_station,36,2.41815456547556e-11,5e-10,True
+q_phase19_conservative,36,2.41815456547556e-11,5e-10,True
+tuning_accepted,16,0,5e-10,True
+tuning_bad,16,0,5e-10,True
+one_sided_95cp_upper,16,3.92630372658687e-13,5e-10,True

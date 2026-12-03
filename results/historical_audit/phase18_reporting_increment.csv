@@ -1,0 +1,4 @@
+period,station,source_file,n_values,all_exactly_two_decimal_strings,all_multiples_of_0_01_ft,interpretation
+phase18_archive,USGS-01491000,usgs_sept/01491000_continuous_page001.json,672,True,True,stored reporting increment; not certified instrument resolution/accuracy
+phase18_archive,USGS-01646500,usgs_aug/01646500_continuous_page001.json,893,True,True,stored reporting increment; not certified instrument resolution/accuracy
+phase18_archive,USGS-01646500,usgs_sept/01646500_continuous_page001.json,672,True,True,stored reporting increment; not certified instrument resolution/accuracy

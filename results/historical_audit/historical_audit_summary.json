@@ -1,0 +1,23 @@
+{
+  "analysis_kind": "archival reproduction plus post-hoc event sensitivity",
+  "phase18_raw_canonical_values_verified": 8811,
+  "phase18_raw_files_verified": 9,
+  "phase18_method_choices_reproduced": 36,
+  "phase18_main_method_choices_reproduced": 20,
+  "phase19_raw_files_verified": 33,
+  "phase19_raw_observations": 33584,
+  "phase19_selected_windows_all_splits": 2038,
+  "phase19_frozen_thresholds_reproduced": {
+    "MAIN": 0.3,
+    "EA": null
+  },
+  "all_event_exclusion_thresholds_unchanged": true,
+  "limitations": [
+    "Archived approved readings are not independently verified physical water levels.",
+    "The 0.01 ft check concerns serialized reporting increments, not sensor accuracy.",
+    "S01 gives event dates but not exact UTC endpoints; calendar-day exclusion screens are sensitivities.",
+    "The 0.79 ft documentary correction is not subtracted again from already archived approved readings.",
+    "Phase18 and Phase19 legacy development results are not a new independent May test cohort.",
+    "Clopper\u2013Pearson screening reproduces the historical rule; dependent windows do not establish a population risk guarantee."
+  ]
+}

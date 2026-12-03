@@ -1,0 +1,11 @@
+screen,context_rule,excluded_potomac_tuning_cases,main_tuning_cases_remaining,selected_main_threshold,threshold_changed
+none_frozen_reference,none,0,360,0.3,False
+utc_calendar_days,target_only,15,345,0.3,False
+utc_calendar_days,target_and_used_linear_endpoints,16,344,0.3,False
+utc_calendar_days,target_and_required_four_each_side,17,343,0.3,False
+source_est_calendar_days,target_only,17,343,0.3,False
+source_est_calendar_days,target_and_used_linear_endpoints,17,343,0.3,False
+source_est_calendar_days,target_and_required_four_each_side,18,342,0.3,False
+union_utc_and_source_est_days,target_only,18,342,0.3,False
+union_utc_and_source_est_days,target_and_used_linear_endpoints,19,341,0.3,False
+union_utc_and_source_est_days,target_and_required_four_each_side,19,341,0.3,False
