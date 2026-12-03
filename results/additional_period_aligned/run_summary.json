@@ -1,0 +1,41 @@
+{
+  "analysis_status": "newly_acquired_additional_retrospective_period",
+  "cadence_mode": "aligned",
+  "cadence_amendment_frozen_utc": "2026-12-03T12:39:40.593669+00:00",
+  "off_grid_records": 36066,
+  "approved_raw_observations": 230665,
+  "evaluated_utc": "2026-12-03T12:40:17.416832+00:00",
+  "freeze_utc": "2026-12-03T12:36:11.896762+00:00",
+  "acquisition_started_utc": "2026-12-03T12:36:20.685847+00:00",
+  "acquisition_finished_utc": "2026-12-03T12:37:21.582725+00:00",
+  "raw_records": 230915,
+  "usable_observations": 194599,
+  "qa_excluded_observations": 250,
+  "planned_windows": 4280,
+  "eligible_windows": 4198,
+  "excluded_windows": 82,
+  "invariance_checks": 165,
+  "freeze_manifest_sha256": "ec71230f4de69a0fafd27ea2f5ad5b8b34bd7795fe9a05834aa00f19e109b46e",
+  "acquisition_manifest_sha256": "2063ad0051580e8397ab54647e916774942c46bcb16103508aafb9c06f67340e",
+  "nmae_equal_station": {
+    "expanded_selector": 0.04321590363764718,
+    "harmonic": 0.25609016633265175,
+    "linear": 0.08493427796590755,
+    "localtrend": 0.04538862252500523,
+    "original_selector": 0.04975759885161952,
+    "pchip": 0.06998533572010873,
+    "persistence": 0.21388487477126636
+  },
+  "nmae_equal_gap": {
+    "expanded_selector": 0.043695925894428424,
+    "harmonic": 0.25953927539695976,
+    "linear": 0.08585603443079894,
+    "localtrend": 0.04590062344537673,
+    "original_selector": 0.050293738333972125,
+    "pchip": 0.07076694083286944,
+    "persistence": 0.21622184297065516
+  },
+  "expanded_relative_reduction_vs_pchip_pct": 38.250058825923375,
+  "external_preregistration": false,
+  "original_first_inspection_established": false
+}
