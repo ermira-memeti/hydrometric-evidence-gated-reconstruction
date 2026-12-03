@@ -1,0 +1,23 @@
+{
+  "amended_utc": "2026-12-03T12:39:40.593271+00:00",
+  "reason": "Same approved Potomac time-series ID changes from15min to5min duringJune2025; original cadence eligibility must not silently use5min rows as15min indices.",
+  "observed_first_5min_right_timestamp_Potomac": "2025-06-26T13:20:00+00:00",
+  "outcomes_inspected_at_amendment": false,
+  "prior_evaluation_attempt": "Started input ingestion then interrupted; no case score files or summary metrics produced or inspected.",
+  "strict": "Retain all approved source rows; exclude any mask whose required15min target/context sequence is not contiguous at frozen cadence. Correct fail-fast implementation to record an exclusion.",
+  "aligned": "Select only actual approved same-series observations whose UTC timestamps are exactly on original6min NOAA or15minUSGS grid, with second/microsecond zero. No averaging/interpolation/merging. Record omitted off-grid observations. Apply identical frozen selectors/calibration/thresholds.",
+  "reporting": "Alignedgrid analysis explicitly amended after sourceQA before scoring; strict-original-cadence results retained as sensitivity. Do not claim amendment predated source acquisition.",
+  "aggregation": "Within-station then across supported stations. Every stratum reports its actual station count; incomplete-month station means not represented as5stations.",
+  "strict_bootstrap_empty_station": "Retain43block draws perstation asplanned. A replicate with no eligible cases for one station is undefined and retainedasNaN. Report validreplicatecount; bounds conditionalondefinedreplicates, not silently redrawn.",
+  "unchanged": [
+    "2024 training windows",
+    "selected methods",
+    "calibration masks",
+    "calibration quantiles",
+    "normalizers",
+    "gate0.30",
+    "gap durations/start times",
+    "evaluation dates",
+    "predictor formulas"
+  ]
+}

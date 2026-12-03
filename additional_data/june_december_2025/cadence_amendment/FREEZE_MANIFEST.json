@@ -1,0 +1,13 @@
+{
+  "frozen_utc": "2026-12-03T12:39:40.593669+00:00",
+  "amended_engine_sha256": "09623a02e7dd858f725214fe67216aeac0ebc361759d339431e87dbd94a9c39d",
+  "original_engine_sha256": "1986c4f728971576f52c1e277c269d9d27dead75e619c16d5b2ac2d3b846bbd3",
+  "original_freeze_manifest_sha256": "ec71230f4de69a0fafd27ea2f5ad5b8b34bd7795fe9a05834aa00f19e109b46e",
+  "acquisition_manifest_sha256": "2063ad0051580e8397ab54647e916774942c46bcb16103508aafb9c06f67340e",
+  "amendment_hashes": {
+    "CONFIG.json": "2f82cd5c4b53b446a131ca52e997b17745d638440323b8064d746ba678956cbe",
+    "PROTOCOL.md": "38b0b042b853b3a44e3fcfcbaf82a2d57f23ce05becf324048b841b21ecdb9d4",
+    "source_cadence_counts.csv": "6c6611aa9e3161813ff497386d02066ef16c9c706a5f79b08cdf8591fc713cb6",
+    "source_cadence_first_occurrences.csv": "4e8a2898d070d2eff0bde1dc1bf3cb677a5ba7d6d6c4b49baa1346c08dbcdddc"
+  }
+}
